@@ -6,6 +6,8 @@
 - `assets/game-profiles/`：角色资料背景、服装、头像版本与入口图。
 - `assets/finder-modes/`、`assets/finder-full-menu/`、`assets/finder-tracker/`：事件查询入口与列表图片。
 - `assets/game-phone/`：短信图标和已核对的卡片图片。
+- `assets/guide-menu/`：攻略旧版页面的导航图片。
+- `assets/fonts/`：攻略页面使用的游戏标题字体。
 - `assets/legacy/`：原页面内嵌的头像、立绘及其他图片。
 - `manifest.json`：每个素材的相对路径、字节数与 SHA-256，用于发布核验。
 

@@ -1,6 +1,6 @@
 {
-  "count": 812,
-  "total_bytes": 254730803,
+  "count": 819,
+  "total_bytes": 255285387,
   "files": [
     {
       "path": "assets/finder-full-menu/charaview1.png",
@@ -466,6 +466,11 @@
       "path": "assets/finder-tracker/yumithumb2.png",
       "bytes": 67856,
       "sha256": "52405f0b6ac3a4e305cbe3a797c5e9644efb3162accdc07e157006acbdf35e09"
+    },
+    {
+      "path": "assets/fonts/Hellowins.ttf",
+      "bytes": 77792,
+      "sha256": "1793ccc8b470bf30517560120b7759c1be3451422c73acbd488b1518d8a60d38"
     },
     {
       "path": "assets/game-menu/Amoreiza-Bold.woff2",
@@ -3656,6 +3661,36 @@
       "path": "assets/game-profiles/yumievrep2.png",
       "bytes": 17082,
       "sha256": "f684c3798f0c7bae6d21716d10a1ab3befba0e194997dbfaf7f425ed680ea149"
+    },
+    {
+      "path": "assets/guide-menu/charaview1.png",
+      "bytes": 101620,
+      "sha256": "cb9dcdfca92a3edbbd5a897177bd0e67cc023936d5b4d621e4e6b8c0c846be9e"
+    },
+    {
+      "path": "assets/guide-menu/charaview2.png",
+      "bytes": 90896,
+      "sha256": "62dd0cf2e3b8bd77826fe5f4dcf45f991a3e9650473792e54469a9177a6a156e"
+    },
+    {
+      "path": "assets/guide-menu/happyview1.png",
+      "bytes": 46912,
+      "sha256": "4eceaf36c132cc51cb906e21e62083407cdf98867496236b03a8386373264101"
+    },
+    {
+      "path": "assets/guide-menu/happyview2.png",
+      "bytes": 61102,
+      "sha256": "ea814038bdbaff9a4157b1fc5900e97b75c93a15127d8c93793de26ca6237332"
+    },
+    {
+      "path": "assets/guide-menu/mainview1.png",
+      "bytes": 87686,
+      "sha256": "c1ee3aa80d5a336818bce54559f9e1cd202e4723be0e3acc8c69597e0c172908"
+    },
+    {
+      "path": "assets/guide-menu/mainview2.png",
+      "bytes": 88576,
+      "sha256": "bc06ef05087cd7398b981ee034b7b4422e5c2d9cfa61e240dd9a3c1ab6616238"
     },
     {
       "path": "assets/legacy/avatars/Ami.webp",
