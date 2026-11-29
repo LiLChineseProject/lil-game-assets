@@ -1,0 +1,4066 @@
+{
+  "count": 812,
+  "total_bytes": 254730803,
+  "files": [
+    {
+      "path": "assets/finder-full-menu/charaview1.png",
+      "bytes": 101620,
+      "sha256": "cb9dcdfca92a3edbbd5a897177bd0e67cc023936d5b4d621e4e6b8c0c846be9e"
+    },
+    {
+      "path": "assets/finder-full-menu/charaview2.png",
+      "bytes": 90896,
+      "sha256": "62dd0cf2e3b8bd77826fe5f4dcf45f991a3e9650473792e54469a9177a6a156e"
+    },
+    {
+      "path": "assets/finder-full-menu/happyview1.png",
+      "bytes": 46912,
+      "sha256": "4eceaf36c132cc51cb906e21e62083407cdf98867496236b03a8386373264101"
+    },
+    {
+      "path": "assets/finder-full-menu/happyview2.png",
+      "bytes": 61102,
+      "sha256": "ea814038bdbaff9a4157b1fc5900e97b75c93a15127d8c93793de26ca6237332"
+    },
+    {
+      "path": "assets/finder-full-menu/mainview1.png",
+      "bytes": 87686,
+      "sha256": "c1ee3aa80d5a336818bce54559f9e1cd202e4723be0e3acc8c69597e0c172908"
+    },
+    {
+      "path": "assets/finder-full-menu/mainview2.png",
+      "bytes": 88576,
+      "sha256": "bc06ef05087cd7398b981ee034b7b4422e5c2d9cfa61e240dd9a3c1ab6616238"
+    },
+    {
+      "path": "assets/finder-modes/full-hover.png",
+      "bytes": 147544,
+      "sha256": "ae6d05182a1a69bec7c59ce671618e6780acc40396f6bb4cc517ada4b7947ec9"
+    },
+    {
+      "path": "assets/finder-modes/full.png",
+      "bytes": 232264,
+      "sha256": "625ff9569594773d77f10355062b68b2888c78d2efd370248429b0b7d3bf16de"
+    },
+    {
+      "path": "assets/finder-modes/spoiler-safe-hover.png",
+      "bytes": 265149,
+      "sha256": "0e4e20e873c552872d5125b7d344ed11bd9b9f45315a7f054bf94d4ff580a6c1"
+    },
+    {
+      "path": "assets/finder-modes/spoiler-safe.png",
+      "bytes": 237698,
+      "sha256": "42cc8abe8c398fcbd4075d0321028182c7b1c45a497aff40955b184c3bffec0f"
+    },
+    {
+      "path": "assets/finder-tracker/amithumb1.png",
+      "bytes": 71422,
+      "sha256": "488d9990556a102bf146bb4f1efe81311b93498f37b6c6cebf03a4da2dfea281"
+    },
+    {
+      "path": "assets/finder-tracker/amithumb2.png",
+      "bytes": 72085,
+      "sha256": "5a5351b50d0e7e6d18918580d70a7b3c0f573d9af9dbed5aab3f0321b4abfe44"
+    },
+    {
+      "path": "assets/finder-tracker/ayanethumb1.png",
+      "bytes": 74437,
+      "sha256": "6f52ed08fb0618c0b35be39b906d4d9b7619552dd6839284dea549e53a65e900"
+    },
+    {
+      "path": "assets/finder-tracker/ayanethumb2.png",
+      "bytes": 78754,
+      "sha256": "e6b1168199093c2e889fa5d604a9a6c9c993fdfa4cf98ff65258f3d4ee6509d4"
+    },
+    {
+      "path": "assets/finder-tracker/chap1hover.png",
+      "bytes": 253376,
+      "sha256": "23679ff3c2633004d8143e625ab43d2baae0513b742cb6a8282e2824e5e4898e"
+    },
+    {
+      "path": "assets/finder-tracker/chap1idle.png",
+      "bytes": 197639,
+      "sha256": "d9d541c228be471b5767f4cba07a427c94476d071358406ecf45cbdf182388c2"
+    },
+    {
+      "path": "assets/finder-tracker/chap2hover.png",
+      "bytes": 278672,
+      "sha256": "be895303a8c505f6d44f7a724fe4f2eaacbdb796d69daf4d1cc9881ee1b14aec"
+    },
+    {
+      "path": "assets/finder-tracker/chap2idle.png",
+      "bytes": 196092,
+      "sha256": "a4ec91f6deee1c9c193ad2c51ca2a6974c4a05941f8812666250b3bbb1a1217b"
+    },
+    {
+      "path": "assets/finder-tracker/chap3hover.png",
+      "bytes": 280489,
+      "sha256": "e5d6de04672fc2c7caa2fcc967144fc7ef7014e757afa15c301e52ad21b81417"
+    },
+    {
+      "path": "assets/finder-tracker/chap3idle.png",
+      "bytes": 245604,
+      "sha256": "cb1f6f6b136ff46b86b29d271a4398f657213a96d7e54ed4a536757219ad3468"
+    },
+    {
+      "path": "assets/finder-tracker/chap4hover.png",
+      "bytes": 259990,
+      "sha256": "100d91f22ad1344b70f851b5a29bb70f7ab72e02ecb17539af6a01786be1fd59"
+    },
+    {
+      "path": "assets/finder-tracker/chap4idle.png",
+      "bytes": 182648,
+      "sha256": "3efa218a1fb12e0534ee6bfef88aa3eebad909dc734436da7fcaa862baf727ae"
+    },
+    {
+      "path": "assets/finder-tracker/chaplocked.png",
+      "bytes": 213553,
+      "sha256": "a06009836dfce941584d71c63f0df3f4eb50e672998e326b81ed8a10cc703635"
+    },
+    {
+      "path": "assets/finder-tracker/chikathumb1.png",
+      "bytes": 75852,
+      "sha256": "e0086c05596eccb76c20b20f1efeaeedba6e91a2f35b580cd54da707acd51dc9"
+    },
+    {
+      "path": "assets/finder-tracker/chikathumb2.png",
+      "bytes": 76581,
+      "sha256": "3e0d472efc28680b3fdeca37fe3f238c9783b2096d83a3fb437c755d10e11aaf"
+    },
+    {
+      "path": "assets/finder-tracker/chinamithumb1.png",
+      "bytes": 68709,
+      "sha256": "ffcdaf2bb7f36a572a3d7ae12a480fbce205cb37e1f38e9ecb9dc7a509376957"
+    },
+    {
+      "path": "assets/finder-tracker/chinamithumb2.png",
+      "bytes": 72008,
+      "sha256": "4d78fd368d9d7740a15630da5ef8c9fedd3a67c2067511c493127caa4514a877"
+    },
+    {
+      "path": "assets/finder-tracker/futabathumb1.png",
+      "bytes": 69181,
+      "sha256": "3771c94761845ecd9a6b3835f32762802bae03425acb70b802e716c5f9a273fd"
+    },
+    {
+      "path": "assets/finder-tracker/futabathumb2.png",
+      "bytes": 70710,
+      "sha256": "f9c0e441aa42b1b6cacfedefa4f84b7ed81d1c27df38972db6e9b1ea6eefedb3"
+    },
+    {
+      "path": "assets/finder-tracker/harukathumb1.png",
+      "bytes": 65117,
+      "sha256": "047037cc212cf1702ac3be275862d1093534b8f58bdbf4b12bdfcc90085c364b"
+    },
+    {
+      "path": "assets/finder-tracker/harukathumb2.png",
+      "bytes": 67533,
+      "sha256": "06da1af0088639b34a5c1c9ded19fa729e05050597999accd56f4b8e2e506440"
+    },
+    {
+      "path": "assets/finder-tracker/imanithumb1.png",
+      "bytes": 64360,
+      "sha256": "f89685a09c8634e7fd2ee2fc66326cb78fe60c502adf99c280dfad5ac4b4bc39"
+    },
+    {
+      "path": "assets/finder-tracker/imanithumb2.png",
+      "bytes": 66444,
+      "sha256": "d4720a0484b5e4eab317ba2dbb8b4231385da0745605c363da006c335e2e5c3e"
+    },
+    {
+      "path": "assets/finder-tracker/iothumb1.png",
+      "bytes": 73310,
+      "sha256": "26b234c04a6e7ab3408f4768cdbe90bd933dc937f1ae1c58113f0ed380d69361"
+    },
+    {
+      "path": "assets/finder-tracker/iothumb2.png",
+      "bytes": 73953,
+      "sha256": "8393259b79d4d058eba542c7591844bc768b4752853983b0b51ee7a0fa379573"
+    },
+    {
+      "path": "assets/finder-tracker/kaorithumb1.png",
+      "bytes": 71792,
+      "sha256": "de3007a5ae3e2b59a1e3ebd26efbfb581ba0c6a9670bb60e37732a3b956158ef"
+    },
+    {
+      "path": "assets/finder-tracker/kaorithumb2.png",
+      "bytes": 73036,
+      "sha256": "05e1fe6b156d431cc5df2796300bfb5134237f705b199adabe9c752b62c22d29"
+    },
+    {
+      "path": "assets/finder-tracker/karinthumb1.png",
+      "bytes": 66578,
+      "sha256": "9cc57bfd98c868b74c858d2cde2d4901d14f05159a8d8ab1cf9a0bc2092fe201"
+    },
+    {
+      "path": "assets/finder-tracker/karinthumb2.png",
+      "bytes": 70611,
+      "sha256": "213949f0476e143a95e9c0aab9531442411541c8b296af7898c5ba53eaf4e3c1"
+    },
+    {
+      "path": "assets/finder-tracker/kirinthumb1.png",
+      "bytes": 71678,
+      "sha256": "7eab85e59e01691259e0195bad4c19a25d4d0c00a22744b2264bb1c80e623f65"
+    },
+    {
+      "path": "assets/finder-tracker/kirinthumb2.png",
+      "bytes": 75985,
+      "sha256": "db36cfe81dc9a03af2ac9aef63af410491ee504ebd1fc42075ad0b438dc08f03"
+    },
+    {
+      "path": "assets/finder-tracker/maincharaview1.png",
+      "bytes": 88554,
+      "sha256": "2ae0423850689552535e16230e916408a2ed368207a313e4dd0051d92830b2bf"
+    },
+    {
+      "path": "assets/finder-tracker/maincharaview2.png",
+      "bytes": 70608,
+      "sha256": "825c65d7f3a8b0c25894a67128a1fa7d35183d4b68f9df399c21eeda9263a794"
+    },
+    {
+      "path": "assets/finder-tracker/makithumb1.png",
+      "bytes": 69036,
+      "sha256": "d3bbd48adaf94c391707ca3000d2abacb69ec7450fccf0894f1386c603d9ccd1"
+    },
+    {
+      "path": "assets/finder-tracker/makithumb2.png",
+      "bytes": 71614,
+      "sha256": "3fbffbc914ff4dd50eee801ed91230d47578adb6a57a4496819f893cc88ca8f6"
+    },
+    {
+      "path": "assets/finder-tracker/makotothumb1.png",
+      "bytes": 72116,
+      "sha256": "a719ad40cbf842d0a6498c7a391016a454e145ef12c3afda788f4126d1cf8593"
+    },
+    {
+      "path": "assets/finder-tracker/makotothumb2.png",
+      "bytes": 75793,
+      "sha256": "9d8aa9ccd867a55e07ae572a548c05a8173c0e3032f67f81ee71026ad3b0349e"
+    },
+    {
+      "path": "assets/finder-tracker/mayathumb1.png",
+      "bytes": 67036,
+      "sha256": "41d49458fb83fa17c956490cce4092ba756d15054976bec51f3cc8f5477567b4"
+    },
+    {
+      "path": "assets/finder-tracker/mayathumb2.png",
+      "bytes": 70993,
+      "sha256": "cbf64aa3ab80467a97931af938806b77d1075f2094bbf8e58f408f1cfc5bb99a"
+    },
+    {
+      "path": "assets/finder-tracker/mikuthumb1.png",
+      "bytes": 67170,
+      "sha256": "a4f5d96e7ad0630eb099966a58bc6d0b53661051b7b1664cc0c5eb9c29d9d46a"
+    },
+    {
+      "path": "assets/finder-tracker/mikuthumb2.png",
+      "bytes": 69109,
+      "sha256": "dffe3377403a195441f03a12b021ec37b9c6ffb384941505b2bc40f4d5b2add8"
+    },
+    {
+      "path": "assets/finder-tracker/mollythumb1.png",
+      "bytes": 72653,
+      "sha256": "bb5986e0f1ab152b75adca1c703211a40de78a2d918a2990066fe053e1226bfd"
+    },
+    {
+      "path": "assets/finder-tracker/mollythumb2.png",
+      "bytes": 75278,
+      "sha256": "45cc3295780519c4e5e49a37e3458a3e4cc30a3f34c374d4387a14b47dc527d6"
+    },
+    {
+      "path": "assets/finder-tracker/naothumb1.png",
+      "bytes": 11884,
+      "sha256": "2c573cb0c004aafa62e43d830fa92503c9496cb1a06c8cab0660072abc312239"
+    },
+    {
+      "path": "assets/finder-tracker/naothumb2.png",
+      "bytes": 13030,
+      "sha256": "0e575ad8ecae7b1006fe70c7c2775fa6ed9d39b2db3f6697ec47a1f242570768"
+    },
+    {
+      "path": "assets/finder-tracker/nikithumb1.png",
+      "bytes": 69769,
+      "sha256": "df6fc02e0dec38a8c6ab5a45b7814bca50214b2f585dbba8ff92103df3cb2f4a"
+    },
+    {
+      "path": "assets/finder-tracker/nikithumb2.png",
+      "bytes": 69861,
+      "sha256": "4c53f3a032a4a1a21b180fbef8466ff9c688e3318ca68f89f478266a90ec9231"
+    },
+    {
+      "path": "assets/finder-tracker/nodokathumb1.png",
+      "bytes": 67400,
+      "sha256": "98203bd9ee5381c86fc7cd1f1e22dcec1425cf97254bd5476dd201c7861c3813"
+    },
+    {
+      "path": "assets/finder-tracker/nodokathumb2.png",
+      "bytes": 68947,
+      "sha256": "98e3824586860adbbfc5f32fc83540e2b503296353bd75d49c955f9e8cb47b5e"
+    },
+    {
+      "path": "assets/finder-tracker/norikothumb1.png",
+      "bytes": 65764,
+      "sha256": "829084d2d067fa9f2e23b553dc2ae6e24151a8fec4d38eff69b71608d8b63308"
+    },
+    {
+      "path": "assets/finder-tracker/norikothumb2.png",
+      "bytes": 69218,
+      "sha256": "4f38255650e9a536a46ccf1ac0c313e57da7c67f1e5dea31abba59822f6fa4d6"
+    },
+    {
+      "path": "assets/finder-tracker/osakothumb1.png",
+      "bytes": 73015,
+      "sha256": "a81762d187d2b337bff553b96d89709eb71041af81a95efc11cc6fd2e85dc010"
+    },
+    {
+      "path": "assets/finder-tracker/osakothumb2.png",
+      "bytes": 73874,
+      "sha256": "c605cfe1ab5db4c9916779f4509903d308fda97bb04160b3cf2d77ecd5206f85"
+    },
+    {
+      "path": "assets/finder-tracker/otohathumb1.png",
+      "bytes": 70157,
+      "sha256": "2b44bf09b2089c19fe9e62e34e9b72e0610642cc71f93b24a7a15ffb8cda0149"
+    },
+    {
+      "path": "assets/finder-tracker/otohathumb2.png",
+      "bytes": 73207,
+      "sha256": "ecbf96aac78614a37e67dbcc442ac9f7fd195cfaf9b09505a55d7af43e64dca3"
+    },
+    {
+      "path": "assets/finder-tracker/rikathumb1.png",
+      "bytes": 69546,
+      "sha256": "54e8ad156780910671e61265e48c97b633384177dfc0ddf0405b1096aa842f15"
+    },
+    {
+      "path": "assets/finder-tracker/rikathumb2.png",
+      "bytes": 72399,
+      "sha256": "5c59b4de96d5289bf26992efdce75463a9d6d8a50981b5cbb5330503f3333fec"
+    },
+    {
+      "path": "assets/finder-tracker/rinthumb1.png",
+      "bytes": 70338,
+      "sha256": "9af188b3dce59bb5448e9d51450ab45748d2414ace539706c153fa10476687db"
+    },
+    {
+      "path": "assets/finder-tracker/rinthumb2.png",
+      "bytes": 72334,
+      "sha256": "f1ec1c668d89b6c9d5194797c00375ddca83f7d2b939519d2ec0e34f9ecce63f"
+    },
+    {
+      "path": "assets/finder-tracker/sanathumb1.png",
+      "bytes": 9898,
+      "sha256": "2e0a4b748c0db671dd1a181c67fe71e9a15223401efa464da90164fef80fcece"
+    },
+    {
+      "path": "assets/finder-tracker/sanathumb2.png",
+      "bytes": 11588,
+      "sha256": "7fa3c0d386ceb1859fe1a299abf4c8b9865031ab745a25a4562dee49a1ea42f9"
+    },
+    {
+      "path": "assets/finder-tracker/sarathumb1.png",
+      "bytes": 71995,
+      "sha256": "9a47ffa4f6eb412b42e185c5555619b53e5af179e548501982fcdc5991c73bbe"
+    },
+    {
+      "path": "assets/finder-tracker/sarathumb2.png",
+      "bytes": 73901,
+      "sha256": "d0c08267b9ba6767d01df6fc1df271dd795f103986d88ee2d0c5c1863dcd10b3"
+    },
+    {
+      "path": "assets/finder-tracker/sidecharaview1.png",
+      "bytes": 64702,
+      "sha256": "dd71fd94a913777a1847c53bb6e403c0ad1062b82b35cdff638f19fc49c0adc4"
+    },
+    {
+      "path": "assets/finder-tracker/sidecharaview2.png",
+      "bytes": 63664,
+      "sha256": "9c2c27991e01a84b40217b9af9d6ad87a0b5a51466fd874c65defe405df44d5b"
+    },
+    {
+      "path": "assets/finder-tracker/toukathumb1.png",
+      "bytes": 64679,
+      "sha256": "4845bc0e8af1be7b72c0146422736d5ea12bc7383d430e0bd240f77e8b8f2c13"
+    },
+    {
+      "path": "assets/finder-tracker/toukathumb2.png",
+      "bytes": 67596,
+      "sha256": "a3963a34de0c609272f277fc2b468b39896859b5b63cc0181df0162e89cd4f52"
+    },
+    {
+      "path": "assets/finder-tracker/tsubasathumb1.png",
+      "bytes": 72972,
+      "sha256": "dcbb4197339e942b7f20ddc0460390e6214ffc2731cc48ba86ca57175c1b0cb5"
+    },
+    {
+      "path": "assets/finder-tracker/tsubasathumb2.png",
+      "bytes": 75929,
+      "sha256": "33c7c74371837ed18a04892972baa18616274f901027a891e7c2a948fb1ae57d"
+    },
+    {
+      "path": "assets/finder-tracker/tsukasathumb1.png",
+      "bytes": 69518,
+      "sha256": "eabfb15051786da05773561f25b41839807af5eda77fdbbf4cf7dd37c9724f55"
+    },
+    {
+      "path": "assets/finder-tracker/tsukasathumb2.png",
+      "bytes": 73815,
+      "sha256": "06a46db34075931d8e492a524eb202c29717c2e2bc942c6f4c97798323ae8e13"
+    },
+    {
+      "path": "assets/finder-tracker/tsuneyothumb1.png",
+      "bytes": 61413,
+      "sha256": "d3a47a500769f97263d9263242ad4cde45c75ed96547fd4afb6b216ea5a32246"
+    },
+    {
+      "path": "assets/finder-tracker/tsuneyothumb2.png",
+      "bytes": 63261,
+      "sha256": "eb9787166ca3121b42a431ff8811a44095f2b4cefaac35925c41b396deb2ef2c"
+    },
+    {
+      "path": "assets/finder-tracker/utathumb1.png",
+      "bytes": 73802,
+      "sha256": "fd74779aed470dae3b59c73255fef3a93b8fe261d1922f0381a6eb4b71f1ca73"
+    },
+    {
+      "path": "assets/finder-tracker/utathumb2.png",
+      "bytes": 75840,
+      "sha256": "af2e8c5c0f9b8fbd3f455bd1cb85d0e45b07edccb10c0d8bfcaa015fcb8f58e9"
+    },
+    {
+      "path": "assets/finder-tracker/wakanathumb1.png",
+      "bytes": 68555,
+      "sha256": "fcce78f5782ed10d32fdce82448adfa6eda180eab807585f788f91d12498f3b5"
+    },
+    {
+      "path": "assets/finder-tracker/wakanathumb2.png",
+      "bytes": 69595,
+      "sha256": "d43089d1b81ffa75bf21aab11c1f1d0d709963eca52fc64cb29e33e90605042d"
+    },
+    {
+      "path": "assets/finder-tracker/yasuthumb1.png",
+      "bytes": 12028,
+      "sha256": "0b87c4df462ef3705b06c7dc8a85362ff736dd870b8e171c37981fc1e3e64b54"
+    },
+    {
+      "path": "assets/finder-tracker/yasuthumb2.png",
+      "bytes": 13176,
+      "sha256": "9ec462979c35a008521c8a33637be50d40825e88292e5aa751788539d1ec6564"
+    },
+    {
+      "path": "assets/finder-tracker/yukithumb1.png",
+      "bytes": 71142,
+      "sha256": "96170fcd16c5385982213afab03b03d21439ec5a019c054df225d357b8db8e1b"
+    },
+    {
+      "path": "assets/finder-tracker/yukithumb2.png",
+      "bytes": 73705,
+      "sha256": "66292c32970608237a6084b634f6dfda2f9f4e1689c6f12a4acfd7717fcce4b0"
+    },
+    {
+      "path": "assets/finder-tracker/yumithumb1.png",
+      "bytes": 67893,
+      "sha256": "f5f465265f4660cd2cb0953b0b5ab1fb8c64aa0719867262a38be235e9d2621a"
+    },
+    {
+      "path": "assets/finder-tracker/yumithumb2.png",
+      "bytes": 67856,
+      "sha256": "52405f0b6ac3a4e305cbe3a797c5e9644efb3162accdc07e157006acbdf35e09"
+    },
+    {
+      "path": "assets/game-menu/Amoreiza-Bold.woff2",
+      "bytes": 23432,
+      "sha256": "91e2c3d10e6dac118aaace8a6abaa3dc6bb2d0a49830a07a243758361038d0b3"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuamifanfest26.png",
+      "bytes": 2661106,
+      "sha256": "038014ac19ffe2291f53dfbae18631516a3aa6173acc1a4c6cfdabf6b9597fc1"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuayanefanfest26.png",
+      "bytes": 2639838,
+      "sha256": "654c83dd87899930b214b374fb11ac2f7c2ba1e5d4f8c93dae7394af6126eadc"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menudec2022.png",
+      "bytes": 2600618,
+      "sha256": "8ae423baf15c587b7421bd3ce5807bed53b79a9a77459f8bb9d8e6aee9edd536"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuextra1.png",
+      "bytes": 1786082,
+      "sha256": "bd0c206e1056be7629321633cd351c9634d2260a673f0bfc2f5a7706293172d7"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menufeb2023.png",
+      "bytes": 1826500,
+      "sha256": "998267a00c176f1f29b8a203581f3495fb88fd2e50a9e851e3c62ce297045450"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menujan2023.png",
+      "bytes": 2211840,
+      "sha256": "3473891cf73974b117ddf07b8ec8b2a47f69ea4538748b3fb86c68b8d2246b62"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menujuly2023.png",
+      "bytes": 1702231,
+      "sha256": "983a9f1a66b410465dc16c91578deea9592e9326a0d5876cf69b7abd5baef98a"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menumikufanfest25.png",
+      "bytes": 1784117,
+      "sha256": "4bdd52f79fcf5b50cdd7ac1517b54bcc64992de8b2eea0772fc86c65873a2b4a"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menunaofanfest25.png",
+      "bytes": 2226249,
+      "sha256": "3ec002b029d05e65a0870182035c50925e8ccc4c98bc5577ab9ed3fe19a6b145"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menunorikofanfest25.png",
+      "bytes": 2042922,
+      "sha256": "a0f0942379e82e65b92626b46367f8237245dd93a120dcd402a35aed0272b022"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuotohafanfest26.png",
+      "bytes": 2706822,
+      "sha256": "adcf46f71bf2b205baa1900de22ad28dab2af4b402b67fff988de80a9c3aee26"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menusarafanfest26.png",
+      "bytes": 3202212,
+      "sha256": "370ff8d9ba02dea4f1808e609db2c7b142227f846c5e002155abed007e077f22"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menutsukasafanfest25.png",
+      "bytes": 1932754,
+      "sha256": "579a757de9eac488abbfc87b8dbd48046c82fe82881f892a5269d9273e39c58d"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuwakanafanfest26.png",
+      "bytes": 3059894,
+      "sha256": "ea783f35ee68ed60504a492d2dbc9dda18dfbbe8eeaa372341c8c61541a523f6"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuyasufanfest25.png",
+      "bytes": 2978627,
+      "sha256": "6b981161842749a601a63f6491a8ac547f2638d71dec4dffbbf9a9f04887ac41"
+    },
+    {
+      "path": "assets/game-menu/dlc/main_menuyumifanfest25.png",
+      "bytes": 1861828,
+      "sha256": "ed090131a306dc5cffc9170223414812a4b2329d623ded4b6ae78b2e4215f45a"
+    },
+    {
+      "path": "assets/game-menu/game-menu-overlay.png",
+      "bytes": 4116,
+      "sha256": "afb78d37640174c726bba7ea29e0a29758adf64f713da77a707286710102643d"
+    },
+    {
+      "path": "assets/game-menu/main_menu.png",
+      "bytes": 2246374,
+      "sha256": "2a1bc8f5f429c4bf97f231035a6bbe66c2b80c1eb04dc39cbc15569ad44a9689"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.25p1.png",
+      "bytes": 1773282,
+      "sha256": "d4b27dadbb5a1efe310fcd971e416875f054739bc8dfae2ca7919efa299200c3"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.25p2.png",
+      "bytes": 2013000,
+      "sha256": "4854323747e16a5bfdb336a969a9e40ffe3d011e765f013096742251d4f59330"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.26p1.png",
+      "bytes": 1913540,
+      "sha256": "36ca8c160352fd308701b6d9c5449045324fecf60e51a6291f5301aeaa702fea"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.26p2.png",
+      "bytes": 304852,
+      "sha256": "6c6b89fb832943d14e4a69b6ac87f32462e47c99c09ac5b9875cb4886eb7f656"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.26p3.png",
+      "bytes": 1552271,
+      "sha256": "80998440c54c16e01dc5fd843b00fc6638d40278cf6cc248f8b2757c3dc0641b"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.27.png",
+      "bytes": 2116389,
+      "sha256": "6996d90d6b945915516f5d7db8699fb1077ff79386c200cf86df67a8a322ad9d"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.28.png",
+      "bytes": 2082914,
+      "sha256": "cac7bb5f36a8783513ecbf4d74ba899471c7d19368070b7930c2fe6d81a106ff"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.29.png",
+      "bytes": 1922086,
+      "sha256": "763d4545b68e91595788caa8bc764c5c25139d2a450073e508f3ee0485ccaece"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.30.png",
+      "bytes": 2011522,
+      "sha256": "e5648677acc68a19db3234e7b768b34daca69c87d3f174523e3d622bcba30642"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.31.png",
+      "bytes": 1447678,
+      "sha256": "2821e5a74a940861f0f681a6221dc2f0326cf3aa422ea8cc08fe10568d0d4c34"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.32.png",
+      "bytes": 1975692,
+      "sha256": "1f998e3a5c10963d0bbb169745ed7eff7b5cd0dfed6946a1b8590f312f14de92"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.33.png",
+      "bytes": 1635014,
+      "sha256": "0900317011e290d6893582dfa7984964935a7613cc95955fbc9e2d1b30e28548"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.34.png",
+      "bytes": 1714583,
+      "sha256": "fc16ffa132038d9a403e96965666aa0ead4da0e607f8ff3a9195a2fe967937d7"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.35.png",
+      "bytes": 1830908,
+      "sha256": "06f00336be540435c9ed1fc080201d1f2fe9696688c1fc0da7b4bcf08840d6a1"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.36.png",
+      "bytes": 1874290,
+      "sha256": "02d2bf7403f402cb9ff8c8f75c215e6aed1be9c872b250de16eb46ad885f0e12"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.37.png",
+      "bytes": 1847331,
+      "sha256": "6a95302de799f799860be14933f04a3655c241dc67e04b13afcd8f7fa70bc4d9"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.38.png",
+      "bytes": 1861778,
+      "sha256": "5c35342f171d75438fb4b1fd027a3deb5ea38a6c88704d8e30787ccf31811ae6"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.39.png",
+      "bytes": 3086664,
+      "sha256": "6287d6230dfdf21d45f594b57a699ba1b28b85583766aa6fb2c8c42d94d8b996"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.40.png",
+      "bytes": 2112693,
+      "sha256": "23e4a317278d06099fbda4c5d6277b2c1e80c48af94dcf31155b1d77bba069c3"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.41.png",
+      "bytes": 2034451,
+      "sha256": "38203c965076206eb477d70bedae471f87c39faf7047f521b03edc97e200666e"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.42.png",
+      "bytes": 1470467,
+      "sha256": "7dd57c8c6fc85531f5418e3cec8f2b712c13394d97db7c4e9257d92141e7248b"
+    },
+    {
+      "path": "assets/game-menu/main_menu0.43.png",
+      "bytes": 2150054,
+      "sha256": "2198f255523420ab25533c7e94b74714c099647054a06c23fb7d53c1ce7a1043"
+    },
+    {
+      "path": "assets/game-menu/main_menu1.0.png",
+      "bytes": 3027036,
+      "sha256": "e8237e4c8528e9a2e0ad4e4a3f80a564277b737c1e8530947b793f3aadde6978"
+    },
+    {
+      "path": "assets/game-menu/main_menu2.png",
+      "bytes": 2204943,
+      "sha256": "472305a729c36a2ea9a236ccc705200abbd33cf58038993212819cc6c8af4f47"
+    },
+    {
+      "path": "assets/game-menu/main_menu3.png",
+      "bytes": 2378336,
+      "sha256": "84c4d5324fffbc8e124b11457810516379035ac51efaaf1cb285bd54e9c93194"
+    },
+    {
+      "path": "assets/game-menu/main_menu4.png",
+      "bytes": 2145245,
+      "sha256": "37f86317bf679cfb7f9a106f54180ebc238d079a9f15488adf69386ab8321d01"
+    },
+    {
+      "path": "assets/game-menu/main_menuapril2023.png",
+      "bytes": 1610812,
+      "sha256": "c63ddb95c9e4dd145d77afd19f8f5f4b6b3f9785204deb62b3407e174b48bd28"
+    },
+    {
+      "path": "assets/game-menu/main_menufeb2023.png",
+      "bytes": 1652879,
+      "sha256": "5e4c6314e830563c982fc0b5ba739b0cd2787478be8b91bd5519201aa5963263"
+    },
+    {
+      "path": "assets/game-menu/main_menujan2023.png",
+      "bytes": 2146734,
+      "sha256": "13b5ca924c54c21a48eca3c81f5e058f8845cf26a4809bf7140f292a3d1fb8c1"
+    },
+    {
+      "path": "assets/game-menu/main_menujuly2023.png",
+      "bytes": 1904856,
+      "sha256": "2d3d97f2046248f8047d02ebab22aa402458dbc34bc2f6beccbc2cef0029bdda"
+    },
+    {
+      "path": "assets/game-menu/main_menujune2023.png",
+      "bytes": 1765543,
+      "sha256": "4d49211c1d73abca5d0a5912852dd74509ee5fa890a2ed2cf2e616063e0d1076"
+    },
+    {
+      "path": "assets/game-menu/main_menumarch2023.png",
+      "bytes": 2083492,
+      "sha256": "0bc59164ff34d36e4a465de6b5b2dceba3bc975fa2bd07c67e5dd68d56458302"
+    },
+    {
+      "path": "assets/game-menu/main_menuMolly.png",
+      "bytes": 1579221,
+      "sha256": "786ba74759de2560e885e9094c57ea86f8838009b6d7bb5411d41e767dab21ac"
+    },
+    {
+      "path": "assets/game-menu/main_menuold.png",
+      "bytes": 2554786,
+      "sha256": "7ce90c323eaf846a1d22e08f9b0033fbb8fc5e4cb279f950ea2aa9322166774c"
+    },
+    {
+      "path": "assets/game-menu/main_menusfw.png",
+      "bytes": 2280637,
+      "sha256": "86187eeb9f3dac0073cef1bf1a49a45d02bec3e701a19ffa822bba45318b72a5"
+    },
+    {
+      "path": "assets/game-menu/MiSans-Regular.woff2",
+      "bytes": 247620,
+      "sha256": "9d322bf86e9732c8e32143f3470507168a9c9b1598f5bfab202ea438d2b7f642"
+    },
+    {
+      "path": "assets/game-menu/overlay.png",
+      "bytes": 95171,
+      "sha256": "cfbeba6be9bce6c60c0609b49459b337339d764b060734670e26f76a64f44025"
+    },
+    {
+      "path": "assets/game-menu/specialmenu.png",
+      "bytes": 252418,
+      "sha256": "46d4860c43854438f6c730a2f81a4e20334d47875bffe00412813f1e22bb423e"
+    },
+    {
+      "path": "assets/game-phone/cards/ayaneroofpicidle.png",
+      "bytes": 22182,
+      "sha256": "b954c6c6b93a9eacc13ac7a44cb2eb6042acc1b56fc2d64862e55115f2fec4e1"
+    },
+    {
+      "path": "assets/game-phone/cards/ayaneroofpicsmall.png",
+      "bytes": 29218,
+      "sha256": "e2b622fa5d3004aa19439cea48bbb6953a5add835c40769d7e7d9666cbd2a7ae"
+    },
+    {
+      "path": "assets/game-phone/phoneblank.png",
+      "bytes": 708,
+      "sha256": "49febe42cdb23127e9283cd55e8f3f4afd4e0061c0ac3022b9f9fd81f4155224"
+    },
+    {
+      "path": "assets/game-phone/phonehover.png",
+      "bytes": 2636,
+      "sha256": "068227839092a8abbb9811305953b744a0f1feff42df9cfb8d67a6826484385f"
+    },
+    {
+      "path": "assets/game-phone/phonelock.png",
+      "bytes": 17452,
+      "sha256": "2ae117ce61f8d05d59700616f3d220d6c5eaf7ef25658cbdb44ff7ab8ed7a9e1"
+    },
+    {
+      "path": "assets/game-phone/phonenewhover.png",
+      "bytes": 3194,
+      "sha256": "97231d8098d8d0c620e41c67ce36124e439004f1fd8a462c8ae63725aec7fe56"
+    },
+    {
+      "path": "assets/game-phone/phonenewnotif.png",
+      "bytes": 2488,
+      "sha256": "7dccddc396ac5685fb2f69d336e3ec87c94a6f18454ea39c65f05f48d0f9812d"
+    },
+    {
+      "path": "assets/game-phone/phonenotif.png",
+      "bytes": 1788,
+      "sha256": "84390d53a2766ed08e19a6997e32f3669719360c5dd8c48fc1cddd89609dcd87"
+    },
+    {
+      "path": "assets/game-profiles/amievrep1.png",
+      "bytes": 24720,
+      "sha256": "e9c9f68b6fafe3ef923474934ddf8fd5bb3d6dbcb56764f8d40bbe3d0c9bd5d3"
+    },
+    {
+      "path": "assets/game-profiles/amievrep2.png",
+      "bytes": 26898,
+      "sha256": "1fa93318205c5202504f68947b235f0a4fab646e12a12759461d8ca97251c715"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuami.png",
+      "bytes": 90032,
+      "sha256": "a6628ea4cd0bac9a742a4b80e7b555d6657a8850502604b5865ecaa9f5d874f7"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuamipajama.png",
+      "bytes": 114972,
+      "sha256": "d0d2ca3d301208ade83fd6f637819d4b539cf8df1b23c92d4a7a5ff9f9a4da18"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuamiwinter.png",
+      "bytes": 135700,
+      "sha256": "5754d4165a60077e2f50e025671bfdfbfbcc77292889d8b50ff7f2a45c5b2444"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuayane.png",
+      "bytes": 101116,
+      "sha256": "f79f43193d30265a36cb396f0435564386e63e6d335776447c15fef8d06989e1"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuayanepajama.png",
+      "bytes": 103720,
+      "sha256": "e59b07622b537fd10c16510ad0c29f87da09621d202be6eae6e4fc342cbe23b2"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuayanewinter.png",
+      "bytes": 106882,
+      "sha256": "0063fd0bea45fa267f2620fa000cc57bb2fe254af2db546ea7b071caa4de093b"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuchika.png",
+      "bytes": 123908,
+      "sha256": "3be6e99589b457b18da5e5f6e43f29caa3fa3d836c81d0cfd91c304cc0dfc93c"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuchikapajama.png",
+      "bytes": 105690,
+      "sha256": "d271175a0e8c93f6cfc8294628952fc9586eb37fb5f2efc20264a221e7522d27"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuchikawinter.png",
+      "bytes": 118302,
+      "sha256": "21775a3eb54787b126e1221970e81a8b1bcb5c5a68cffbe0579eb25bfb0e6b34"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuchinami.png",
+      "bytes": 86960,
+      "sha256": "b07a4da1c936cb994ee385eba47127ae94cc4e755091290df108498713e64730"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuchinamiwinter.png",
+      "bytes": 103714,
+      "sha256": "251ecf4a8f9b90107bc81035180e26f7172ca710bcad1d7d32fbbd242c5a40cc"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menufutaba.png",
+      "bytes": 93780,
+      "sha256": "8a4e45ea59f95653a38e40d62ad6ee0330379b8ec011e9e0a08603cd03068dba"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menufutabapajama.png",
+      "bytes": 98388,
+      "sha256": "4ea12a953014bf77567edf9d49bc485af6b6b0d01cb4d29c9eb95c7e84ee6805"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menufutabawinter.png",
+      "bytes": 111448,
+      "sha256": "5c6133d5d4da6f2077c160b1ea8b44d2f2b3032e0733956593d73514415a2d25"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuharuka.png",
+      "bytes": 114336,
+      "sha256": "12c2624a65764f2bad4ca81f20081e16c4e93153f2a223bf10d0fd536fe5beb4"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuharukawinter.png",
+      "bytes": 100822,
+      "sha256": "4c16fc5cc8ba5040a920a38d1d1db39869c9d4d82c2af351c01d364439425b06"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuimani.png",
+      "bytes": 108700,
+      "sha256": "2277e253582d87155823603e3bb37fd451983acfa4027a9983d7cfa6aa682798"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuimaniwinter.png",
+      "bytes": 115912,
+      "sha256": "c2871035af13f8c8afe2c8f38e89f0f79c785bbe584b325c6d8b74fa9fd2f19e"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuio.png",
+      "bytes": 99558,
+      "sha256": "90c77ad5c069af244a0cad58fae126000a086efbe14c1aa3b351c8308b9fd456"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuioold.png",
+      "bytes": 99014,
+      "sha256": "0cdde500f4f36c56751fa4514a458148eeb7f3eb3dd16b4644323848f1abf350"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuiowinter.png",
+      "bytes": 85676,
+      "sha256": "931ef0eadb1e9cb3f5b90cfd8c5d9cb9697a889431d1e73968807c693ae18977"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukaori.png",
+      "bytes": 105324,
+      "sha256": "253e81af6c59310b71cd870df4b38b1a0aaebaf3e994a8d6ce71560edf547018"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukaoriwinter.png",
+      "bytes": 115742,
+      "sha256": "8fbe428a43bb5b76cd364c84b218c9d6d01d05767fb37fbce7597ee685440d74"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukarin.png",
+      "bytes": 100304,
+      "sha256": "4462553c777e3e66f83a09b7e8dc8ab50cb7f55f8cb4096112c8e18e138059eb"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukarinwinter.png",
+      "bytes": 97234,
+      "sha256": "d7c891f6d4a6c1f5b7c122ff490c37489c23c616202ce892542b2d71f2ba29ac"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukirin.png",
+      "bytes": 80552,
+      "sha256": "3ec859c106da9037a8c41df8dd9088f00bedad413a2584b4373664ea79e0c509"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukirinpajama.png",
+      "bytes": 78880,
+      "sha256": "fa9fa192416d0cb5da74ee4a10d3ceb6583759c62fddd728ba98a9436267f6b7"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menukirinwinter.png",
+      "bytes": 115488,
+      "sha256": "d2b8b539fda465cccb76720ecbd1a806203e15225f55a8729de714a2a2eca368"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumaki.png",
+      "bytes": 96038,
+      "sha256": "fe1c35b084c3491b87980828912d3c67fd27e647abd54825911e3f42e4359f50"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumakiwinter.png",
+      "bytes": 89666,
+      "sha256": "e41adf4a8f84ea2610bbbef52d43f466182c0af4df6971a605aa6b23bf6483dc"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumakoto.png",
+      "bytes": 88214,
+      "sha256": "5a68d8d8a1a9e5d89e64bf7d9288d35a059749751e695958a434df5867002c82"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumakotopajama.png",
+      "bytes": 80228,
+      "sha256": "15b2d58b372a62d0debc4dda3e9b8f3327fc3ee6b892868c0b27dfbd2bd51c68"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumakotowinter.png",
+      "bytes": 114324,
+      "sha256": "c66099f34b49315ca0f30e361bdb0ca7f76bdab066fcb319b42352a1fcf79965"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumaya.png",
+      "bytes": 84338,
+      "sha256": "d1bb49d0fb17967b9d7f118cbda5a0f1db0249f5759bd2c57efa88b65d151971"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumayawinter.png",
+      "bytes": 121278,
+      "sha256": "298da82ece153f4bbabd0598f586131c92f3301f4b875650ddbc3c7cd2885b56"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumayaxmas.png",
+      "bytes": 106142,
+      "sha256": "0b902f8b95f724b05cdaa9ed3f6641f0878de3c1005e42e2558f3765dde20335"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumiku.png",
+      "bytes": 96790,
+      "sha256": "e70bc233b09c1245d86933d0d606c712c41066ba9fd9086f66bf77e4c87cee55"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumikuwinter.png",
+      "bytes": 119220,
+      "sha256": "911939431f15e61c89aedafd927498be5c03e5046ffa6cfbfcb064d6302b0db1"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumolly.png",
+      "bytes": 97142,
+      "sha256": "14d9070641796fb2d4b2fbed1f5d2e71d18dc7aaeacd5a28548ab61665847ab1"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumollypajama.png",
+      "bytes": 735710,
+      "sha256": "b290229273cde971886bfbe7787c6f38c086fdcb2217fa3e481ec391fc282b72"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menumollywinter.png",
+      "bytes": 112422,
+      "sha256": "8a0c03921b79f89c1946e8bd8ccf83cb6143d16e9f4da8dd8d93e59a818f905d"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuniki.png",
+      "bytes": 103482,
+      "sha256": "9d40e37d1500d2c1e0ed1ed13f73f4bfc5ca840f52f4de5947c2c2e1d19ad9b9"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunikiwinter.png",
+      "bytes": 95630,
+      "sha256": "c09613144fa06b140e56da9bd579a2ed89314f668c73b128a5f35beecaa0f1f2"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunodoka.png",
+      "bytes": 106250,
+      "sha256": "d14f519998a75580fe2d6d5e7a80832ca7af1ac0c619f6c63bc3bd41e3afec19"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunodokawinter.png",
+      "bytes": 104570,
+      "sha256": "766a656caa7fc6f9ee3aa2ef4ba3d22ed02c3cd1161ec934f64a34e9a7b6b3db"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunoriko.png",
+      "bytes": 133082,
+      "sha256": "cb5a6bcc615bff430f4a0f09dff6ded3cd84e991ecb923cb4869cd4d9b68eefe"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunorikopajama.png",
+      "bytes": 116578,
+      "sha256": "35c56ff671463a6b7b4324963e12d6b82a71a1db3be9fe7a1f266c8765e7c5e3"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menunorikowinter.png",
+      "bytes": 126382,
+      "sha256": "ff1513e2ef179d339fba3eb78217769841dd4b523d96986e58a87b502a0c0147"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuosako.png",
+      "bytes": 86920,
+      "sha256": "fc9f34fcc56a8506fc6e9c0ef99ef17cadc4325983c8efbd4b8f41b5c127f28d"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuosakowinter.png",
+      "bytes": 105510,
+      "sha256": "5848fac5158e749951542d85915b601bea25fdf0dd6c6826a44641968c8d2bde"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuotoha.png",
+      "bytes": 92104,
+      "sha256": "bb885d55d8dc2fb855a67014cecf8f68a4defda14356054371e3cbab1b866178"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuotohawinter.png",
+      "bytes": 90554,
+      "sha256": "8b30153057fb2c42f7bb3bce71cefc0f6a00dcb0718abd4d6d328f111730018d"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menurika.png",
+      "bytes": 102070,
+      "sha256": "091a8b0042a890f52ce9ed93b4106152d5c6cfff4662e95651f20fc1857c4e53"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menurin.png",
+      "bytes": 90208,
+      "sha256": "eaec1afb81a417d0095c9b44787a269ef4b6422326654039cfada0460243189a"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menurinwinter.png",
+      "bytes": 113040,
+      "sha256": "d10c4a68a98a7d6dc2290ab95d30be324e248bbc545ab661c7cc1003724a3394"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menurinxmas.png",
+      "bytes": 103382,
+      "sha256": "2614029a27d4156c61bc490b0e58ebaa675e1bbe6a11e150cf33f796667954bc"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusana.png",
+      "bytes": 80520,
+      "sha256": "99905a563c2ffa7273043b63e49b8d889d5727b694c25fb927a8503f4e1862a2"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusanapajama.png",
+      "bytes": 528368,
+      "sha256": "41d2b6c659d623eceec89357f96b298ecb8ceac313d1615fbaaab8e27680c2a6"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusanawinter.png",
+      "bytes": 99692,
+      "sha256": "36e1af52615bc306412dc4949490df36249ac03ed3940b28c1da8d619c17a62e"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusara.png",
+      "bytes": 87232,
+      "sha256": "e80881d3a04b7461f6a294c63c7b29b0eaf941944c7055b5d5c44c2145f3f0a7"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusarapajama.png",
+      "bytes": 88264,
+      "sha256": "56e3922388ba52e8387d9aa56b7cc32581682193d6dcdbdb925443f542d350df"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menusarawinter.png",
+      "bytes": 104932,
+      "sha256": "6a41050b1bb585535f639b7fe1e448898e9284b6f895d6cb09d6549b52135bde"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutouka.png",
+      "bytes": 95840,
+      "sha256": "a093783e6df474e4de9c55fa9d93691def9c17a50591c491787e09ee686e5d6b"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutoukawinter.png",
+      "bytes": 89152,
+      "sha256": "b4741d3cdcbdd259074288358df5cd8246a1d40f127a9ace19b9768ce8cdf78d"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutsubasa.png",
+      "bytes": 119440,
+      "sha256": "83710e1ca84ce65db6501d955bf463866b9966ef76d6752aa15a0360213dd68b"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutsukasa.png",
+      "bytes": 98302,
+      "sha256": "a0977b983436ff3593537b3156adf2add9263acbf95c8499e9d2236e522b32ef"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutsuneyo.png",
+      "bytes": 98118,
+      "sha256": "5b693f2ddf90ec7178a3cd57445ef3bc0a178705933b9cd39e475d1f1fe214df"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menutsuneyowinter.png",
+      "bytes": 100732,
+      "sha256": "5348dfd1ba5f521b5e1a1f9848b238dbf21ca34463bfa6590f5fce109c014999"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuuta.png",
+      "bytes": 91338,
+      "sha256": "bf7c767f13cdbd479f2990b75f0f422be55d6acd9447fe3816e34916b89ba966"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuutawinter.png",
+      "bytes": 82558,
+      "sha256": "336a8189e0191b2e8111757201abfad405b8d5b1e352aa4455d6afd592b64af3"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuwakanawinter.png",
+      "bytes": 132972,
+      "sha256": "1e13f47f46e85790cfcb5e338c5e782603d038c94d074693bc7e7a353cec4f77"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuwakanawinter2.png",
+      "bytes": 90918,
+      "sha256": "fe64a1f772d1a4c0866bbeb9c8e05f93cb701a3d3d8179e2b2e24d46df326008"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyasu.png",
+      "bytes": 87586,
+      "sha256": "7948fd12153112bc0dcf52a9a37762164eff358f9d6fd412837211d43f05fd81"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyasuwinter.png",
+      "bytes": 94906,
+      "sha256": "aa5cb5ed85dc537b1f109a00384dac1583ade2f72de6414554ff4d2723a41596"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyuki.png",
+      "bytes": 89360,
+      "sha256": "d569eeea5cb4f2598da3628d94473b30d8d1915e98fe4e4ea9cb954ea83d843a"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyukiwinter.png",
+      "bytes": 84558,
+      "sha256": "49ad245a46f2d30cebf58621160e36a41b4f48b26f655e939711fe60280381e8"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyumi.png",
+      "bytes": 88828,
+      "sha256": "1ebb6745ae0e5099d92dcdaacf608bb22ebf86168e2c62a79196af8088696e24"
+    },
+    {
+      "path": "assets/game-profiles/archive-0.61/game_menuyumiwinter.png",
+      "bytes": 95748,
+      "sha256": "7b8a51ced00eea4b437f95be84faab24fb643c73a61e3ed2033e13695b782ad2"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/amithumb1.png",
+      "bytes": 11612,
+      "sha256": "a2053489f6853f8f7cd58c9bfa46e61ef5657454262d7bb8842f74257a10a106"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/amithumb2.png",
+      "bytes": 12546,
+      "sha256": "0445e80b74dd86f4fb9cbacc6cb604deb3b778b4f327fffdca200e3433476cc9"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/ayanethumb1.png",
+      "bytes": 11522,
+      "sha256": "30069659a2775e79b8c2702c4e12938cd5e29caa0bfd881dc4f8db92a0c069e3"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/ayanethumb2.png",
+      "bytes": 13078,
+      "sha256": "fbbbeecfed6717387c12163fccf7249266f749cbff7415374706626528a783f6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/chikathumb1.png",
+      "bytes": 77310,
+      "sha256": "1ee6b5b38a1bb9b295409f34fb5a333887f41e764fcbd55a5993f8988ce71641"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/chikathumb2.png",
+      "bytes": 77722,
+      "sha256": "8eb49f2b92aadca7c9c6caa0f59462e51c3b430a0cbe918ac0f4e71b0b61524d"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/chinamithumb1.png",
+      "bytes": 71845,
+      "sha256": "b4a324b1073e40218027ad730a68471a2d6b77124c4ea6c992eb04668b34de06"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/chinamithumb2.png",
+      "bytes": 74556,
+      "sha256": "6a1fb4906b58afc35fabb40f8c3032d4a63d27ae5b23e2d4697f72c0954ec112"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/futabathumb1.png",
+      "bytes": 59244,
+      "sha256": "8fc199cc765b22f2e87f35c75fb3bc1052ad9cf3a3eaaea8e3eb7d10bd1c6dc0"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/futabathumb2.png",
+      "bytes": 60896,
+      "sha256": "4de6e5860692a63029cbcf6223dedf11312ead2924b78c48488a3cdd4eeef38f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/harukathumb1.png",
+      "bytes": 73133,
+      "sha256": "8c91044b32421d804f7548a91bc87416816e7aea7b09277c52b8761a46a42f40"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/harukathumb2.png",
+      "bytes": 76670,
+      "sha256": "aded546019f0b3445b5c10b0b4b6700f1f473fcf32ea4ab16e20bc081fd3db1f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/imanithumb1.png",
+      "bytes": 11894,
+      "sha256": "48a424b2138f80778fc785a1e7ec9af3cc495963e9e7a85eaf5b82615ceb4455"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/imanithumb2.png",
+      "bytes": 13548,
+      "sha256": "822b9f2711e03fd2b866d81fca35282f00254dee3058294bcab87f7418653f95"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/iothumb1.png",
+      "bytes": 76953,
+      "sha256": "08c0f21514cc579e8c780180e04368b887cbe9b02e205969e99726d90808e05a"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/iothumb2.png",
+      "bytes": 78153,
+      "sha256": "78e4ccd3c20cc1255a2b792e812344e2f1e5465397bb5ebcf03a54cd771b4752"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/kaorithumb1.png",
+      "bytes": 76025,
+      "sha256": "ce6b468bf34bccadc00cf10712719ffd55ef0cf7ef076ac244357fa35278cceb"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/kaorithumb2.png",
+      "bytes": 77309,
+      "sha256": "817119652964a30a0865648f61e09a24c6e0c0caab85a6487dfb6bc660ac0c1e"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/karinthumb1.png",
+      "bytes": 79491,
+      "sha256": "84ba33e5c2df6ac4d8207c091c9ed46625a7f1bd22830537beb2e732de74a5cf"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/karinthumb2.png",
+      "bytes": 82478,
+      "sha256": "f209658e9c392f06b941be05e6a5db90f83fbf9ec785699d39daa9fc3e9a8333"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/kirinthumb1.png",
+      "bytes": 11970,
+      "sha256": "e3d74dd3a59f311e94fd3e7ac4c8bd6ad770a33067bd897aba191623b2cbe480"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/kirinthumb2.png",
+      "bytes": 13608,
+      "sha256": "cd0ef6479e6adc973dcdd1be5534a1ca495bb0f6e241ed6ed6fbba191ee0a5ab"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/makithumb1.png",
+      "bytes": 73705,
+      "sha256": "c4feecc132fa708572aad79f44321ffc2f26cafc8fccc8b6db414c2ba8b0b7f9"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/makithumb2.png",
+      "bytes": 74617,
+      "sha256": "521f82ff5f580029a94f5ba1bcb8dc341d1cf8da4cd4ed200ae9502ab930d260"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/makotothumb1.png",
+      "bytes": 8668,
+      "sha256": "94e44534726b81a5d0f736a09cfd53d1e91344a96d0596b3a2ce481ded05c11e"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/makotothumb2.png",
+      "bytes": 10560,
+      "sha256": "dbf242c92f6fd5458e5572ffd1925811dee88bfb6825fe8e0db6e1450669f406"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mayathumb1.png",
+      "bytes": 74847,
+      "sha256": "c0c2f69621bcfd132c985dcc54ee8fec19ca4fbcd236dc69238e4ec228779922"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mayathumb2.png",
+      "bytes": 75501,
+      "sha256": "752888b00502b391d4a97a48dc23db35a3272f01fb1217180c0cbc0d4762a0f9"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mikuthumb1.png",
+      "bytes": 11964,
+      "sha256": "07f3664febd180d49fa39d29ba8c229539b0ac70c54a863d8bc5246eb6e83d70"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mikuthumb2.png",
+      "bytes": 13408,
+      "sha256": "41233e33fee29af42fba613dcc4b169371d678801e9bdf4d54cd5c10f2db82e4"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mollythumb1.png",
+      "bytes": 12418,
+      "sha256": "9d2f082a4fa205a771eae6f7ea4d00989d75c758d0bd99d8f1101b82affc8ef8"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/mollythumb2.png",
+      "bytes": 13598,
+      "sha256": "35ef3ecfaf5c76d060cf74cadce76d3c6be4d02beb6f56fe01b4127f10cbea52"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/nikithumb1.png",
+      "bytes": 77307,
+      "sha256": "df650c0900ede578112916525d186d7a997e87ae8f5ebc896c2e5046d88938b3"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/nikithumb2.png",
+      "bytes": 79297,
+      "sha256": "62b19fd31a476093816791b83e8fad10550e0c8d02e6bc534d47df3bf7926643"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/nodokathumb1.png",
+      "bytes": 9610,
+      "sha256": "b704ad54298ea4dbdf5b7be2a9130145952bd1701bfa9831af17678a5c225e6a"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/nodokathumb2.png",
+      "bytes": 12016,
+      "sha256": "e47133706739ef03d4c04427f94b059836d7f5ec5b86813172a3119a72619de8"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/norikothumb1.png",
+      "bytes": 11474,
+      "sha256": "f2b1442723053b6f5b90b18a9dc8bbc3d641d3b9ff6862d512ea50fbf086d2ab"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/norikothumb2.png",
+      "bytes": 13350,
+      "sha256": "3ca86c77cd39fa27b9125dda7733a64d7fbfcc2ad7ee5342c2ea5bc6cfe3dda4"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/osakothumb1.png",
+      "bytes": 72525,
+      "sha256": "3defcedbd96dab63e1aba2e7e8164e5f42842397898bee2861e8e92cf3dbb570"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/osakothumb2.png",
+      "bytes": 74839,
+      "sha256": "0e6f9024d5ebdd2861ae2566ed223b1f41098c437e55002c80069e88e64bd3e3"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/otohathumb1.png",
+      "bytes": 71673,
+      "sha256": "94d9e96ddf7a0a744320509d2703b62485840fb7a19922ebe8a24357ca0d2ed0"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/otohathumb2.png",
+      "bytes": 72840,
+      "sha256": "46d5d4045160631b6d5df15d4dc85318e29f122101dd83986f9b8d9a33cd7e44"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/rikathumb1.png",
+      "bytes": 10412,
+      "sha256": "2ff570aabd9420080ae391ab83bbb71b9321b3ec5f95338fdc27b6c8f43bb72a"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/rikathumb2.png",
+      "bytes": 12218,
+      "sha256": "4111fe4d294b3a803ae837a683367fa15cbe4b54a142dab8e2906a1ae2c0dab8"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/rinthumb1.png",
+      "bytes": 10892,
+      "sha256": "e3dcfa001b9046160fa83eae25c31fc9838becabc67b7ee4d70b63a5dbeb8cff"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/rinthumb2.png",
+      "bytes": 11874,
+      "sha256": "311306c3f8f6df22629bdc90b75f78773d6be9dad239e9c5eaf8329058545b0f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/sarathumb1.png",
+      "bytes": 78670,
+      "sha256": "ac91532482544762f416b8c4cf4c1f17c3f5d01a7a0f770c655729a76e359823"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/sarathumb2.png",
+      "bytes": 80069,
+      "sha256": "e851eefef0e78c9dc26f1a84c4f20632133dd621aa7e314ba0426a433fd3e871"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/toukathumb1.png",
+      "bytes": 9510,
+      "sha256": "88b70117b4dd4d3df085c37303b4cfeb88f3364cd00cde8240f634e2dfd04369"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/toukathumb2.png",
+      "bytes": 11040,
+      "sha256": "f21e27f99adc49d0b4a3c78dfb08d4381eb0dc5435198fe0472dacd0088588be"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsubasathumb1.png",
+      "bytes": 10906,
+      "sha256": "822ed0f492a7fb9d84527b8491aa6d4d3a9d0f15c79015769a005d10ded3bde2"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsubasathumb2.png",
+      "bytes": 12338,
+      "sha256": "db88b59e52ccd395c5283883a30830da0f2d9873d4884fc2f687fcc688ab3197"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsukasathumb1.png",
+      "bytes": 9402,
+      "sha256": "2d17a29bee33e0e6903e541e8baf7e9db97bd9dc42b92a4db0e3e99775e4f795"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsukasathumb2.png",
+      "bytes": 11186,
+      "sha256": "c036444d1d345689cc8d699e4b8c3166a91476afcd1525a3527a08e00d630142"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsuneyothumb1.png",
+      "bytes": 10116,
+      "sha256": "ada625d105553fab007931533c16255d33fd84414c564bee78a5da4204ac3930"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/tsuneyothumb2.png",
+      "bytes": 11076,
+      "sha256": "3916a6da549fe3a3da178af36e92eb290b71c5358a9d2c5504349a870a070dac"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/yumithumb1.png",
+      "bytes": 71544,
+      "sha256": "a45b9e4e1af923fd7550923797e5c27337ebeed0e7f47764eea39fc2fcd05cef"
+    },
+    {
+      "path": "assets/game-profiles/avatars/0.61/yumithumb2.png",
+      "bytes": 72725,
+      "sha256": "f8417fb0550868d368a130c539d6da4fdb9477c4612fe81a4dd07aea847d63cb"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/amithumb1.png",
+      "bytes": 63935,
+      "sha256": "9f11b258fc85bd4afa2d2dedceed0f3cd3526671a48726403517ea3fd4cc266f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/amithumb2.png",
+      "bytes": 62927,
+      "sha256": "6051ccaecee32766944c4ae37faf1aa10037f5505ee7e4d0c1f6f48aaf9a846b"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/ayanethumb1.png",
+      "bytes": 72378,
+      "sha256": "d5fc1487709fef38054d193ef040ac4f32c250dd193ac7b541a429bda691deb6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/ayanethumb2.png",
+      "bytes": 73728,
+      "sha256": "df2872d2f0c1ba4e1fd32e54c1a23d102e39f53bea0c4c268e6619066daf1324"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/chikathumb1.png",
+      "bytes": 69826,
+      "sha256": "f85e5a6137b78a944f0b07e5e44cc45361d4a02d9debd2f2e03ed53f2f5384e5"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/chikathumb2.png",
+      "bytes": 69667,
+      "sha256": "09649c77988cb6d1807536fa72296ac6057de89753e35cfd0268d70ca7a13d36"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/chinamithumb1.png",
+      "bytes": 70523,
+      "sha256": "61b1883d50028b139912459baf9321203f6abe0d97ba203b464fc17cfd54bc99"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/chinamithumb2.png",
+      "bytes": 72366,
+      "sha256": "8d458d4c2dab97beec2307136985edf2b4e0b11bc3240f8b51b218141171340f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/futabathumb1.png",
+      "bytes": 71884,
+      "sha256": "46e550b2df0bd2336dd58ee3d752001641283f919a4baf18fe637c8403c21897"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/futabathumb2.png",
+      "bytes": 71861,
+      "sha256": "8bde9050312dd6e173ad3062f0d49536a7d196c4d410a9710cd935b7c4e48081"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/harukathumb1.png",
+      "bytes": 72627,
+      "sha256": "c40c87d41448f4c60de4449307a40a3ef2200a075a69c00f89eed13f1786e0e1"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/harukathumb2.png",
+      "bytes": 73225,
+      "sha256": "eee83f3c884f6093dd13a4c8081cc120cd5874a977d6e8ccc7ad4d872d64e93d"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/imanithumb1.png",
+      "bytes": 69896,
+      "sha256": "fc265ed30d7c5b26afbc67988e92d0fb6f188f37a46a5ba71997bb2dfabf0a2a"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/imanithumb2.png",
+      "bytes": 69176,
+      "sha256": "101cffe64b2f46516da413ec9534af597fced956706b4b907e841be727f5425e"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/iothumb1.png",
+      "bytes": 76263,
+      "sha256": "5e356fd54df149372a35a4f5e877df98083d18c55cc9277796447977fda0c4b6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/iothumb2.png",
+      "bytes": 77100,
+      "sha256": "c5d59f2dd651a79b0290be2f62830691ee454eb285cf354e45a6eef037c228bf"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/kaorithumb1.png",
+      "bytes": 65821,
+      "sha256": "e24a3fdadabf3ad380a977f697528e48a7dd1e4a7036a0979956a1efe6106c20"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/kaorithumb2.png",
+      "bytes": 64713,
+      "sha256": "726a48324723ddba665e7a9c5cee54daea0cc8247d86a2f285040754787a91f2"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/karinthumb1.png",
+      "bytes": 76413,
+      "sha256": "75151d2543e1c5efb7bb6a67216a35a6275f9903498ade68dd8387ed96a1cde0"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/karinthumb2.png",
+      "bytes": 76592,
+      "sha256": "0a6e50791e5e9b5c3e9c7d995ce1b0d307fe7e76c17329c9dfd9a0995c9a2fa4"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/makithumb1.png",
+      "bytes": 62176,
+      "sha256": "7dc085147681a9a50d75dfb02d2e4f87c8de2346f252bb0ab0049264b401e4eb"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/makithumb2.png",
+      "bytes": 62997,
+      "sha256": "5036936b2c76e65fde8273c953f43d8f4a2c17ea71c921cbc234f66883d8d9a6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mayathumb1.png",
+      "bytes": 59433,
+      "sha256": "6efffd9e334e560bba841102904871ea2dad7bf9c0eaeef8f6cd09e043d2be70"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mayathumb2.png",
+      "bytes": 60546,
+      "sha256": "572431b7ef09365a0e1cc2cc1a3e5673b36269ff9aab96c03d5cfd9a6c59410f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mikuthumb1.png",
+      "bytes": 57620,
+      "sha256": "0a73753f19f1c85c35158a8778d193b9dd62b15e3151dbba751c9612ff28775d"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mikuthumb2.png",
+      "bytes": 57951,
+      "sha256": "b99e1a77fb99cc3af24e8e4c6fe5f3a7438511c90130d4f715b0a1e760b920f6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mollythumb1.png",
+      "bytes": 69424,
+      "sha256": "8b95d70a1c5e6a0af98edf7fa6cd18f93036a4f625a81faee24e46c4582017bb"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/mollythumb2.png",
+      "bytes": 71723,
+      "sha256": "a62970d534d64dee7b3f64b3abe8f255a820ca4babeb4bca90809712d16dfbee"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/nikithumb1.png",
+      "bytes": 72731,
+      "sha256": "0a85536eb1d687aa5a886fd3ce97f9746b7512b6bf959c3c0b2a1f615f157f3b"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/nikithumb2.png",
+      "bytes": 72475,
+      "sha256": "6b6b1e2b7eb5a180716c0769f97d31b3ab61f595ac9d3ec549a8bfe4e400dd65"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/osakothumb1.png",
+      "bytes": 66047,
+      "sha256": "6c1af8df2d03b76a0285c9bc59b568521f521de501f81708b147556c6620f898"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/osakothumb2.png",
+      "bytes": 67986,
+      "sha256": "2ee4337f4980e6c5d2753f3bdf609d1f0557210d267459a0227dbcd895ebde9b"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/otohathumb1.png",
+      "bytes": 66688,
+      "sha256": "6123efcb4ffcadf2b749e6100908170bcb6ed26dd3553747840ccc3c0a2e8723"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/otohathumb2.png",
+      "bytes": 67268,
+      "sha256": "60805a51af48b34033c4ccdfcd83f2f35e724ea9123a3d91ef0945d3ac831ed9"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/rinthumb1.png",
+      "bytes": 62082,
+      "sha256": "aaa5fde8ed7ec4d8f65377d9186df8713b154cf4bcd555700fc444002038a9ba"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/rinthumb2.png",
+      "bytes": 63555,
+      "sha256": "44b6862b16e22766b8667cdcb19277f1be10b1430fc3ec480f6e2f6cd77dddcf"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/sanathumb1.png",
+      "bytes": 59574,
+      "sha256": "72ec6f6da4ce7cc30c8bc2c54df989bd1638ba8212146c46e9c8df39a0cf61dd"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/sanathumb2.png",
+      "bytes": 60193,
+      "sha256": "e8b47f47edc687cb9b2db6a908a4c7cb71a7dec85d1493d5e64db2cc0feeafa2"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/sarathumb1.png",
+      "bytes": 68142,
+      "sha256": "296989848fdfa56fe2ae8e5be2c0bdfd37510cb247e040f5c16462070e8d4a35"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/sarathumb2.png",
+      "bytes": 67763,
+      "sha256": "1ffd7966f25f6586e04bdf60d734979a11f22a23e6412ee77da4b8344139c952"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/tsuneyothumb1.png",
+      "bytes": 72759,
+      "sha256": "325b5d3e1387639e1450485df6ad9740b94e0f30c0517c06eb9a99e45db004b6"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/tsuneyothumb2.png",
+      "bytes": 74562,
+      "sha256": "4d47d439008c7e2bf95d8dce4cb29452df42e22dbd7396ed4b9640750ba21df9"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/utathumb1.png",
+      "bytes": 72575,
+      "sha256": "9fbeb9d58d741637c405c0739e6ad6b9a7d1ba81cbce406b6f0f7a1004c2aa32"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/utathumb2.png",
+      "bytes": 72418,
+      "sha256": "4cc83956ea8171241fb87954a814ad2785f7c5df675044b5c9eb19f84a216735"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/wakanathumb1.png",
+      "bytes": 66377,
+      "sha256": "9721867f9c8c9e2fb27c921731f0c4f35a1f73666492de494a95eece11992066"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/wakanathumb2.png",
+      "bytes": 67750,
+      "sha256": "a0165be28d46fa87a18f283a1331e3a2d6791403a9f20f15a31ef4d6057bcd44"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/yukithumb1.png",
+      "bytes": 72995,
+      "sha256": "405085d5932aa9c4b99a869c68c575afbf4a27c67f51b6ade83e5eeaae0a4bc3"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/yukithumb2.png",
+      "bytes": 73899,
+      "sha256": "b9a942cb5b47a6e04a0c5533638dab086cdaae08d588e33a137fd60716dffddc"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/yumithumb1.png",
+      "bytes": 62602,
+      "sha256": "e1e9b1cb00123c1051af90536a21a96dfd787dc634a7d4725380bd5ef3c2483f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-1/yumithumb2.png",
+      "bytes": 62837,
+      "sha256": "ff80124aba22b0d33c9482d1466a7708e2fb6c4437be2cdd406d3a9132e0f44f"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/futabathumb1.png",
+      "bytes": 71250,
+      "sha256": "50d353987c73591576e8966ae8d8b18ec26c11bf6b169c8e91fc001c09f552b8"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/futabathumb2.png",
+      "bytes": 72323,
+      "sha256": "85caa7aa7e9eee73869794e512a2e89529fa6bbcae2bc80f35c1e82d7cc06be1"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/mayathumb1.png",
+      "bytes": 66347,
+      "sha256": "d5e37456113bd94ec5a62d8b34ca0f09b7d5e9f603f650fb7b358688d5371d65"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/mayathumb2.png",
+      "bytes": 67074,
+      "sha256": "5b542fd02b382739713944dd17860ee734b36e35fbe38245816c53e5b39e62e0"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/yumithumb1.png",
+      "bytes": 69260,
+      "sha256": "67ca4db9de21ec6d935a6e686214b8abe6e28aa49b612490bd577dda7e208a3c"
+    },
+    {
+      "path": "assets/game-profiles/avatars/ico-2/yumithumb2.png",
+      "bytes": 68984,
+      "sha256": "b3feab12b414e6f44c96cee26bde2cc5eec29f14cfaf587158ead9e20090703f"
+    },
+    {
+      "path": "assets/game-profiles/ayaneevrep1.png",
+      "bytes": 19102,
+      "sha256": "17beeefbb5b880cd6e490628af68dfa064333a960ee140d83bc02011c2a3a76b"
+    },
+    {
+      "path": "assets/game-profiles/ayaneevrep2.png",
+      "bytes": 18912,
+      "sha256": "ebebe52ff2719556f28e2c7d06966a58ed46a1487ec3c46835002e1f08a4bde0"
+    },
+    {
+      "path": "assets/game-profiles/chikamorningrep1.png",
+      "bytes": 27490,
+      "sha256": "b149c86b63ee30aadbdf979a77728cfcb37666058bbb117cce72148f9906c171"
+    },
+    {
+      "path": "assets/game-profiles/chikamorningrep2.png",
+      "bytes": 29536,
+      "sha256": "0476b7ac24bb61ff2330c81f19c6cdf48666cb4ec1e397cb3b2610aafe58eab3"
+    },
+    {
+      "path": "assets/game-profiles/chinamievrep1.png",
+      "bytes": 21952,
+      "sha256": "7f39549caadc4dcde9c7e3f5471a2e87eeaaf2e445ef55bc1d1f6d9f102524d4"
+    },
+    {
+      "path": "assets/game-profiles/chinamievrep2.png",
+      "bytes": 23168,
+      "sha256": "a1096e0f224cd240763903e6c88e17487eb264e5b43e181e5436fd2c4375c190"
+    },
+    {
+      "path": "assets/game-profiles/futabaevrep1.png",
+      "bytes": 24252,
+      "sha256": "b7f921a2146bce3ec48f362cec956f0fb670ec48f0343e8a8758342fdcd1272b"
+    },
+    {
+      "path": "assets/game-profiles/futabaevrep2.png",
+      "bytes": 26656,
+      "sha256": "bc961209071eddcd803cc3bf71634d6cff21a3ed1554db9e45115d07da6c02b4"
+    },
+    {
+      "path": "assets/game-profiles/game_menualexis.png",
+      "bytes": 799959,
+      "sha256": "6c36a4f79dc0f2a3498735d1abc024a6de61d50336592b429e15481ec985d947"
+    },
+    {
+      "path": "assets/game-profiles/game_menuami.png",
+      "bytes": 553287,
+      "sha256": "f091cd01c322a02d2d3fe22cd12bace55a2baf08a050341d8d181d11756203b3"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamifanfest26.png",
+      "bytes": 572320,
+      "sha256": "1f7d71ea1aca6767de9551a46eef35507ad68d8cdae080d09aeeeafb8d1819d5"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamijan2023.png",
+      "bytes": 532139,
+      "sha256": "48a1a61afdee5f366e1229b5815b9504bc8b39e86350245c40eca25626d7f369"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamipajama.png",
+      "bytes": 530629,
+      "sha256": "47bdebc12dc912d7befb19735c24fdc2ed276928463d1e829592f68569e2bbf6"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamispring.png",
+      "bytes": 453252,
+      "sha256": "e4fc93b83a66a711f3bee14e7a98e324b6a245d8663d80feefd1949f691ce6f8"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamisummer.png",
+      "bytes": 682096,
+      "sha256": "3d6340dee0dad7ba3a79b3689ce2f530bf5ad4c913adf9973657d78e191453be"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamiwinter.png",
+      "bytes": 730715,
+      "sha256": "8b1efaa083be16eb6ed46cb9e141cf27729de5b6c38dac6994ec8fa360d84e6d"
+    },
+    {
+      "path": "assets/game-profiles/game_menuamy.png",
+      "bytes": 100110,
+      "sha256": "d7b2c85820714bf22c747e29a385d4982e64030841a43117f2b5644610627e3b"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayane.png",
+      "bytes": 566139,
+      "sha256": "e5679ef88f9695e0aa49658b1d28acd8f9257b1edd7778c1a9a4d2cd147b6ccc"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayaneblue.png",
+      "bytes": 621168,
+      "sha256": "7ff66ce34d292cec5b2c135549bd1d5814e1ebf14af6f4a25c410d53c2f381a8"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayanefanfest26.png",
+      "bytes": 739835,
+      "sha256": "d4c77fc793e45c11e085010ab26455c4bbb50761b19689eb64d6c6a924488e52"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayanejan2023.png",
+      "bytes": 466394,
+      "sha256": "41951c3f46205836a97c6d57b6986170b478693ff6da7fdecb8651aa5debb52c"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayanepajama.png",
+      "bytes": 571180,
+      "sha256": "fcf09278cac0c452da1637ef46e3c272cbfd05b2ce01ab2811d26f47a959b55b"
+    },
+    {
+      "path": "assets/game-profiles/game_menuayanewinter.png",
+      "bytes": 587300,
+      "sha256": "332b7fb3f42355f00950e032af304368fee9116051caa8d5c040c5e94d6046d0"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchika.png",
+      "bytes": 587096,
+      "sha256": "91b4295d2aaedecaa58bbc306cf918791b6841ef0653c746b1f3ee9b0eab55b8"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikafanfest25.png",
+      "bytes": 575494,
+      "sha256": "6e8d26f1dfcd776fcd3bcfc505dd29344dc081a1bc8734d87e6b4b1081a7ab5b"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikafanfest26.png",
+      "bytes": 542035,
+      "sha256": "834de6d226076a1669f381745982ce4a689a2dfef708bf1e17aab75be356abf1"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikapajama.png",
+      "bytes": 564835,
+      "sha256": "c61297977ad6e5e47c81cc9b424bc957b1beff6214f2fd6592c709ee9b962d25"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikarocker.png",
+      "bytes": 644265,
+      "sha256": "aefc584522d3f3a830dff12e653e32bd4f36f222e2b8ac0559d5e6daa2eb3295"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikatanktop.png",
+      "bytes": 650387,
+      "sha256": "7b5a414951fd7e9242a78741a9ea26e393f3ace271a7a104ffdc505b8620536e"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchikawinter.png",
+      "bytes": 639929,
+      "sha256": "98ac31af4bfc6d9500576381917238e96b9fc7f76a43c9c78fc1071aac0f4245"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchinami.png",
+      "bytes": 501429,
+      "sha256": "fbce495133aa947ce6eb8788a9f04c327b79868c679e15b6a1ce302b2038f9b4"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchinamiblue.png",
+      "bytes": 426309,
+      "sha256": "7793a7640faf51dd639fe5ee80fa11272016f19c6f9b40d2d09888ea69a00eeb"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchinamifanfest26.png",
+      "bytes": 478904,
+      "sha256": "758cee2442be427ae624bd9fcdbdba8086152a23e7184189f1e0e7b8eed6a558"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchinamistripes.png",
+      "bytes": 551183,
+      "sha256": "ad394b07adb97cdfec8ab4664d801d56d0a77ba17edd2c99b9a36f227b23123e"
+    },
+    {
+      "path": "assets/game-profiles/game_menuchinamiwinter.png",
+      "bytes": 560056,
+      "sha256": "a3fe0eca110d4c821f526e3f077a22daca8b4d1a1e19115b034206970c52c895"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutaba.png",
+      "bytes": 587141,
+      "sha256": "1fe4051d35e0cc67784859e6cc3fc69a926e80f233a012e2d7ed16046f733479"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabafanfest25.png",
+      "bytes": 868327,
+      "sha256": "8e41d1476103f212ec6a91ed8d9827c66303c017966f197de2cbdc8031917bff"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabafanfest26.png",
+      "bytes": 691861,
+      "sha256": "9043f1d7049febf06b359f5f05ede89006a595a1780e4416f218ea9cd451d715"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabajuly2023.png",
+      "bytes": 419258,
+      "sha256": "0dda6c8a9ce00b285b75f768a4b8ced0aceb676ca96c6c4634d67e2329802537"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabapajama.png",
+      "bytes": 570221,
+      "sha256": "e1b7973be7d0123c18fa1e0a4809e43d74f0d332ae7425b5e69a8f9558915e55"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabaspring.png",
+      "bytes": 751752,
+      "sha256": "abe567ae66497f168ef9d5eb8e8c7b13d4153268f7d08a3b3da2d40cc5d49eab"
+    },
+    {
+      "path": "assets/game-profiles/game_menufutabawinter.png",
+      "bytes": 761814,
+      "sha256": "e20286bf76a3fd61d1950028ebbd4cef2ecf62f0e1ed028a5313bfd14ad890b7"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharuka.png",
+      "bytes": 628512,
+      "sha256": "f90fbee7eca7d9bb9bee401f2a0a54269e77973da4335699398aa5920a55f8a1"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharukafanfest25.png",
+      "bytes": 667126,
+      "sha256": "87deffa3c0c34e1c4f75d346917adf94b51d1b549fffabbabf082cb2401e575a"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharukafanfest26.png",
+      "bytes": 475416,
+      "sha256": "cfe1c831336f1120d6c8f83aaf9ffac9fd83dbf5279c70a8b51610fb6bdd0ee5"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharukamaroon.png",
+      "bytes": 523781,
+      "sha256": "a2c8d8b005a1f07525ff7a146c7eab5671fa76570c143740d3bcc07491ef32e3"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharukapajama.png",
+      "bytes": 88364,
+      "sha256": "f18a83b13e2eb4a5d4eb0a7c1bcdad9f00a7476e0c2092898337652e123ae0f2"
+    },
+    {
+      "path": "assets/game-profiles/game_menuharukawinter.png",
+      "bytes": 570552,
+      "sha256": "de66f9c6aed026c8e20666aa5cb8c6cb149ecc8dd9db17ff8a780fe82bc1daa9"
+    },
+    {
+      "path": "assets/game-profiles/game_menuimani.png",
+      "bytes": 580099,
+      "sha256": "7499c47f2a2fa3b3370acc4e937f88efdccd6ee7c951b38bd2e0ed1188e75c59"
+    },
+    {
+      "path": "assets/game-profiles/game_menuimanifanfest26.png",
+      "bytes": 641028,
+      "sha256": "28bd46d68505176faf2f606111d116023e7d0c12293d3f77fd7495cba7104b43"
+    },
+    {
+      "path": "assets/game-profiles/game_menuimaniteacher.png",
+      "bytes": 555997,
+      "sha256": "92b9a17c69d408dca9a240c85f4b82f5be5303f30bd3795318f41ee6265b918c"
+    },
+    {
+      "path": "assets/game-profiles/game_menuimaniwinter.png",
+      "bytes": 605501,
+      "sha256": "f4638a957fa50bd4203549e69d950b179977b1de2eac5da315773391fb96b698"
+    },
+    {
+      "path": "assets/game-profiles/game_menuio.png",
+      "bytes": 494509,
+      "sha256": "b0ffe94a38e8e80b158d9e820477103e1e06850103267892587bea8ef8475d01"
+    },
+    {
+      "path": "assets/game-profiles/game_menuiodenim.png",
+      "bytes": 560614,
+      "sha256": "ad9e370e5eea2c0acccb6688e1c7480240e5d0d9dc43f3f96fa1b6851a332471"
+    },
+    {
+      "path": "assets/game-profiles/game_menuiofanfest26.png",
+      "bytes": 554975,
+      "sha256": "441cf32e6ecdf5a5d7a385c7368e6437a1afd0bff8aade9b0f96d6325b490864"
+    },
+    {
+      "path": "assets/game-profiles/game_menuioold.png",
+      "bytes": 558545,
+      "sha256": "9fd13fdc84a066c56d99efdc4a7581ea637d3f9f3ada7d5b31851499ba0ec31f"
+    },
+    {
+      "path": "assets/game-profiles/game_menuiowinter.png",
+      "bytes": 560093,
+      "sha256": "325b9ae2e6f0cb1d2ae080de01ccd6cc904d1962af15dbc639dfdd419a52e303"
+    },
+    {
+      "path": "assets/game-profiles/game_menuioyellow.png",
+      "bytes": 626296,
+      "sha256": "f67ab4c5a88902ab7b64a2d68497096c920271785a887e54c0dafacc96c97458"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaori.png",
+      "bytes": 632663,
+      "sha256": "5ae4cf82d07a78cf5aae9cd6101cf58ed115ad5b14246cc2e257c40a6054f455"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaoridress.png",
+      "bytes": 698745,
+      "sha256": "964bdd4a981f3bda6ccd6d8601e75cdf704c56b63eded95392c2e6885929512c"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaorifanfest26.png",
+      "bytes": 728366,
+      "sha256": "3dabc8235d1f6ee253d5f8954875d89b57fdcfe51144dada1c01abf7e5ffcf42"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaoripajamas.png",
+      "bytes": 388659,
+      "sha256": "d9e59e7d23ea701d4c3ef7e14a70123be6207dee959d77034774baa26ccbb1d3"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaoriwinter.png",
+      "bytes": 746626,
+      "sha256": "18719739f0171cc6029cb8132f304db06aa744f8c280cb2fc08603dbe20fe5d8"
+    },
+    {
+      "path": "assets/game-profiles/game_menukaoriwork.png",
+      "bytes": 589306,
+      "sha256": "bf0b50e241cf28dc213473297fcff77ac0c3101e7e307cbb3cda6a21bc840f21"
+    },
+    {
+      "path": "assets/game-profiles/game_menukarin.png",
+      "bytes": 610822,
+      "sha256": "73d302dbde7e52e1f849cecd35a9d10a27d8c6362801e93bd1431dbb5a3ca385"
+    },
+    {
+      "path": "assets/game-profiles/game_menukarinfanfest26.png",
+      "bytes": 813423,
+      "sha256": "c17440202e06e6021b60863d928d9358c232c1b18ce485905d6a1175a24dcc56"
+    },
+    {
+      "path": "assets/game-profiles/game_menukarinjuly2023.png",
+      "bytes": 393006,
+      "sha256": "10292a59c37bbde153ea21fe356c6a97ed2dfdcad99d3a9c55b937e414f51acb"
+    },
+    {
+      "path": "assets/game-profiles/game_menukarinsummer.png",
+      "bytes": 529849,
+      "sha256": "febdd9c4fa6e3415552055327479765a3ff338b34da15de62dfbc1d113c925f7"
+    },
+    {
+      "path": "assets/game-profiles/game_menukarinwinter.png",
+      "bytes": 694518,
+      "sha256": "4288b61000a3bbc10aa1cf58d8c5e0b674a5b4ada749f87c6727c421ea34f267"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirin.png",
+      "bytes": 511773,
+      "sha256": "bfd170487c133374ff2078c0cf30c13d71021fbfa93200ebd9e566e99ed4348c"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirinfanfest25.png",
+      "bytes": 445361,
+      "sha256": "30d9366149ba68fe85e8d98aefe2586d11ad9770fc7043d1d2590fab6f425cb9"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirinfanfest26.png",
+      "bytes": 467589,
+      "sha256": "27b3f5eaf49057d9f100f4cd2b4bcabf6724535a2c15a44f25a9cd8f771a5af8"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirinpajama.png",
+      "bytes": 464708,
+      "sha256": "25a019acf5934b2e93ac6fdddec64e1ce26d5b79ce5b0bc783fbe6633cb2e363"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirinspring.png",
+      "bytes": 500501,
+      "sha256": "4e9ec56bf6c5992fd02b166c0ec1cf9c3f86af7d2d1e65804463a80a2e8c7e99"
+    },
+    {
+      "path": "assets/game-profiles/game_menukirinwinter.png",
+      "bytes": 661086,
+      "sha256": "2747daf8250cc6644ea363a7aa4b7227eb36ea6f7e05209a43f11986d564fe08"
+    },
+    {
+      "path": "assets/game-profiles/game_menumaki.png",
+      "bytes": 586876,
+      "sha256": "9e483cb1d3e6953c1d5dc686e8760192bcb453703230702f2cbcf8c289f01f02"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakifanfest26.png",
+      "bytes": 807679,
+      "sha256": "662e7d597d1be41c9e756fc3e4fde725e7d66c063c4d27f9182b8aa995546cf2"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakipajamas.png",
+      "bytes": 91972,
+      "sha256": "09898db5b28a51c8783b18d17e49f016b2eb10707a11c5b007654a7bb74bb35a"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakisummer.png",
+      "bytes": 613031,
+      "sha256": "d6db2100277aed9de15240e50a055a1d7484d3caaf2844925f9c9f4b1263042b"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakiwinter.png",
+      "bytes": 623560,
+      "sha256": "4c10e19477ae4604df09531cec800debe25737986f30428a73015118768493bf"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakoto.png",
+      "bytes": 460789,
+      "sha256": "91f5822b1b02b5e8acb591992e44160b7610ad5d2b98a2bcbe343c7bd3912f0b"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotoapril2023.png",
+      "bytes": 431697,
+      "sha256": "760257fd64d25b3035b20cfa685ff934b8b125b7ac3e95496ca553a2931e6804"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotofanfest25.png",
+      "bytes": 632728,
+      "sha256": "9b7b12677f638916e4fc225d081d8539e111f029cc48c306e479ff75c26e5250"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotofanfest26.png",
+      "bytes": 536500,
+      "sha256": "1ad0e603d040b9b43f335aeb4eb7a7626f63467ed49e7ca0c0f95138ea26f33a"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotopajama.png",
+      "bytes": 421763,
+      "sha256": "5d7454dc894a0733c40a7ee51efbd553ba9ce697bec79cb84825392674f82de7"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotosummer.png",
+      "bytes": 566911,
+      "sha256": "2c5401afb5f1ae3b9120bde163fbbfac45deb71c66141c4733627d69a9d28f13"
+    },
+    {
+      "path": "assets/game-profiles/game_menumakotowinter.png",
+      "bytes": 582394,
+      "sha256": "f18029765b74549dd0e4f50a4ff68a56c89f818acd106d0eaa9b333ef3787552"
+    },
+    {
+      "path": "assets/game-profiles/game_menumaya.png",
+      "bytes": 459754,
+      "sha256": "b617aa2ba6012cff51842291669d19e1b33dbe82d5c261b392a87746200c4469"
+    },
+    {
+      "path": "assets/game-profiles/game_menumaya2.png",
+      "bytes": 429242,
+      "sha256": "94036d12691d31995565c5ca719ee8a35acc92ef7ad19f81faf4ac1d052a25c0"
+    },
+    {
+      "path": "assets/game-profiles/game_menumayafanfest25.png",
+      "bytes": 626286,
+      "sha256": "c2dcb303ea31b9d928520ad29bba6413b1db18dd6ac9b39578e2987cf753e984"
+    },
+    {
+      "path": "assets/game-profiles/game_menumayafanfest26.png",
+      "bytes": 561511,
+      "sha256": "d0dadc1861feafa981c9e7bc0d45aef021d15f78ca8e57786d3fc8251e30d7d1"
+    },
+    {
+      "path": "assets/game-profiles/game_menumayamelon.png",
+      "bytes": 400051,
+      "sha256": "b3fbf5b85dc9a82d3822a4bcaec17aa576a44330975f5083d310e3568f8202c4"
+    },
+    {
+      "path": "assets/game-profiles/game_menumayawinter.png",
+      "bytes": 647820,
+      "sha256": "d95259eebef6b5b9fa28dd56dca65c4dae483c5832a405f63cf28a559a9d725c"
+    },
+    {
+      "path": "assets/game-profiles/game_menumayaxmas.png",
+      "bytes": 568608,
+      "sha256": "e008845f90cd1aa2f5fc3ad7fdc9d89700e45c4401d58b4ba38a7be232406716"
+    },
+    {
+      "path": "assets/game-profiles/game_menumeowri.png",
+      "bytes": 372117,
+      "sha256": "3346db22d55b902c23456b2f7a5695dc7a211d2cb386f9c81d8807c45356225e"
+    },
+    {
+      "path": "assets/game-profiles/game_menumiku.png",
+      "bytes": 473036,
+      "sha256": "704e1c6bff8fa8b231c4e73ea939ae427d76301dc87361cb778fb19d61b8d9ef"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikudorito.png",
+      "bytes": 516662,
+      "sha256": "67629c96ab72e952f8a3feebe7275336dd25dccd88b6713ba6b9633a7eccd7c9"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikufanfest25.png",
+      "bytes": 730073,
+      "sha256": "0254c679f54b364e38444fba83abfc994b60391e559ccf8f37dd2f18882dcc18"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikufanfest26.png",
+      "bytes": 576786,
+      "sha256": "05a11cdd2225299967553742c759ea9ab8924b5a1616858fedff08dc21eb16bc"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikupajama.png",
+      "bytes": 544827,
+      "sha256": "74fdcaaf3d016edcb7b55968706031c60297b36139f4ceb82d735c7781b5ef65"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikupajamas.png",
+      "bytes": 109616,
+      "sha256": "14b4609010cf7ab561dd73f443b84a9112b7b0898de9eee70c716016e2302c55"
+    },
+    {
+      "path": "assets/game-profiles/game_menumikuwinter.png",
+      "bytes": 541530,
+      "sha256": "e56fe70fbcddd6d91e4124820f3ace47ce6394bc2a20119945dc2e46e7a96125"
+    },
+    {
+      "path": "assets/game-profiles/game_menumolly.png",
+      "bytes": 470746,
+      "sha256": "c3ed857607399b493c7d53379854685907f4eaa9fa3581c9ed4e61512c496e68"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollydec2022.png",
+      "bytes": 607537,
+      "sha256": "8cbbac4487a3b0858f6215055d4f44f05d5554f7f18044ea43135cec841cb0d3"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollyfanfest25.png",
+      "bytes": 628441,
+      "sha256": "f9ee04dd14d1c3eaeaebf0c75a00831cc0f203907c8f520ceed573af42f02680"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollyfanfest26.png",
+      "bytes": 580930,
+      "sha256": "7717ef1f5c610816dd0fc40c5964867cb6b6d22e2a1c8084830a36706fd2738b"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollypajama.png",
+      "bytes": 515417,
+      "sha256": "9dd8091935cc2fa5aaac7dfc2efc615278bb25b5b00895abc453e57a2d6bed4e"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollyspring.png",
+      "bytes": 469863,
+      "sha256": "bc5b3750446a4e190a03e80db92a8aa254cb0986a5b08f4c0799029967201333"
+    },
+    {
+      "path": "assets/game-profiles/game_menumollywinter.png",
+      "bytes": 587832,
+      "sha256": "57adcaaf7c304b29121efba53a4f56eff5b009660a31f7534b1a6f7ff447d9bd"
+    },
+    {
+      "path": "assets/game-profiles/game_menunaocasual.png",
+      "bytes": 88878,
+      "sha256": "855bffd360660a90eed2ee3ae6f25f1a5dfe7c9f7d8110aff173f3f51f464901"
+    },
+    {
+      "path": "assets/game-profiles/game_menunaofanfest26.png",
+      "bytes": 672315,
+      "sha256": "4eae65383ac22dc9f992cf7bf8c7da0d3eea44eb4af764c757f2fb910a0a4da9"
+    },
+    {
+      "path": "assets/game-profiles/game_menunaohoodie.png",
+      "bytes": 88120,
+      "sha256": "53e363fbc8d6b4e5157a4d4790f7a54a6787d1eb95dafb2ff56628a36233649b"
+    },
+    {
+      "path": "assets/game-profiles/game_menunaomi.png",
+      "bytes": 516074,
+      "sha256": "0c4f68f3cd4b975b0584e8eea922f75caba7bed1552d5fdf35869caef8723526"
+    },
+    {
+      "path": "assets/game-profiles/game_menuniki.png",
+      "bytes": 585850,
+      "sha256": "b79db44aad5f8d3eba419ad78b48b44c54fd4459b4069d40bb09614b643e1b2b"
+    },
+    {
+      "path": "assets/game-profiles/game_menunikifanfest26.png",
+      "bytes": 718013,
+      "sha256": "98cf6210c3d244d17d0adf4e32eaa004659f2d108196a6dd7e853cdef95ccc01"
+    },
+    {
+      "path": "assets/game-profiles/game_menunikipajama.png",
+      "bytes": 474573,
+      "sha256": "31768f55478701eb0eaa9a4bb572b5a8520738d2825e8dab3f89f91cbbb7970c"
+    },
+    {
+      "path": "assets/game-profiles/game_menunikipajamas.png",
+      "bytes": 83888,
+      "sha256": "8b85996d30cfd446daeff1ea37f6fbb3d8efd4f360a87fac7e2ece316139ec58"
+    },
+    {
+      "path": "assets/game-profiles/game_menunikisumika.png",
+      "bytes": 554546,
+      "sha256": "0023b2ed35367742a907070d0b2fac75eb1805fb99df9df121480f7efde577ae"
+    },
+    {
+      "path": "assets/game-profiles/game_menunikiwinter.png",
+      "bytes": 551091,
+      "sha256": "003280b4ab3dd78525071b8fe945a8631d0578bef2290a2074de086532608329"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodoka.png",
+      "bytes": 624465,
+      "sha256": "183d4afab4aa3350747652e6bb731ac0e718843ff93f77f01c6f736af865c342"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokafanfest25.png",
+      "bytes": 779926,
+      "sha256": "52e1f133f4f482328c3320efe53c1d7e3bc198964d5fe2d4bff456ea03a493d6"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokafanfest26.png",
+      "bytes": 731223,
+      "sha256": "e8eb60feadc63f972deb6f2822ec3705feaf72e8ac735d94320045b201913e5d"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokajuly2023.png",
+      "bytes": 378809,
+      "sha256": "8f140bfba30ef34dcad6356f68bc3bbb3602d4c911b9d7060aaaf3bd5604a019"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokamother.png",
+      "bytes": 643786,
+      "sha256": "f41040999bbfa335cd27afcbbfe59f0ae16ba2f5f4876d9116c4ecef7af9605c"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokapajama.png",
+      "bytes": 631926,
+      "sha256": "8d014db815070365b55db2c811a5fc1652d9fef35392e151da6fcc685dddd7dc"
+    },
+    {
+      "path": "assets/game-profiles/game_menunodokawinter.png",
+      "bytes": 638574,
+      "sha256": "1c1b826fc21eb19d0e49d9e8a02d14dd57b31783be16c3724024dffd339bcafb"
+    },
+    {
+      "path": "assets/game-profiles/game_menunoriko.png",
+      "bytes": 670678,
+      "sha256": "b7b18ede0c39678a364815cdca01a61fe416b3a0597f1b71defd693bff04aa4c"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikofanfest25.png",
+      "bytes": 510996,
+      "sha256": "8254ec67170f8d297788cb3ffe71d15eb6eeaec73f0a2f3c1590911812fef5a4"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikofanfest26.png",
+      "bytes": 610437,
+      "sha256": "190a8eedcce2ec0eaec4a01630cb5b95c838d49845fb414ebaef3598a5cd41de"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikopajama.png",
+      "bytes": 601357,
+      "sha256": "2c3578004ba8c1b4a361f9958ae1d1107e7610ac8691ef3893b473c94a458fd9"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikopurple.png",
+      "bytes": 661336,
+      "sha256": "abdb267a7ddbc52b91071865e51d67289d2abad081c78af9f24f3beae676bdaf"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikowinter.png",
+      "bytes": 766042,
+      "sha256": "16e2315ae74ca8a60e18e6dd6703caedc0f7744fcc8ea5d2afa89d95c3931ab1"
+    },
+    {
+      "path": "assets/game-profiles/game_menunorikoyellow.png",
+      "bytes": 737096,
+      "sha256": "a3ce4a3a4513901c000c5b961201d5087da4b42295ef2e4f9bd1374c7cf2fcf9"
+    },
+    {
+      "path": "assets/game-profiles/game_menunyao.png",
+      "bytes": 606010,
+      "sha256": "a961ada077f76c2eaeb15015bfb1011a65a81db98b61c1c979e0bdfecd524376"
+    },
+    {
+      "path": "assets/game-profiles/game_menunyaori.png",
+      "bytes": 526336,
+      "sha256": "399a0890aa708922d1331a62958335b626b749733a1bb97e156dda6a52d7b6df"
+    },
+    {
+      "path": "assets/game-profiles/game_menuosako.png",
+      "bytes": 500281,
+      "sha256": "52bd10ba0b8d8e982855603aea274474c40f4e3d438719082dda3190f49e617a"
+    },
+    {
+      "path": "assets/game-profiles/game_menuosakofanfest25.png",
+      "bytes": 590013,
+      "sha256": "5cc594c7240bf02a0eb39ddd154d1c0ddd294b2d7788e3eab09030269bafc7fc"
+    },
+    {
+      "path": "assets/game-profiles/game_menuosakofanfest26.png",
+      "bytes": 721244,
+      "sha256": "d0e2bbf8394588ed702765d149cc7629346ad6257775ce45c54edd43e07ddc85"
+    },
+    {
+      "path": "assets/game-profiles/game_menuosakotrench.png",
+      "bytes": 509653,
+      "sha256": "7cd20c8b33403fb311cb3d933512f11bd11e56b1ec54a261def880b65b551a25"
+    },
+    {
+      "path": "assets/game-profiles/game_menuosakowinter.png",
+      "bytes": 656965,
+      "sha256": "782af8bcd09d60e0c57abebee851313d639b99e315b9e146817e635d0534c0b9"
+    },
+    {
+      "path": "assets/game-profiles/game_menuotoha.png",
+      "bytes": 515293,
+      "sha256": "e6e6d90d2b417255df5c1fc54b9f0bbe53ce14f59f1dc1c68efce29bf317f6a4"
+    },
+    {
+      "path": "assets/game-profiles/game_menuotohadec2022.png",
+      "bytes": 636148,
+      "sha256": "e3d5c984fa0adefe99036860a3b6b2facdf4dd1fda0675a1aa716df5518f8c2a"
+    },
+    {
+      "path": "assets/game-profiles/game_menuotohafanfest26.png",
+      "bytes": 724040,
+      "sha256": "b8aa9b28ef0c7bbe6145ac283f9811168a86a533b051dd952a8d58423b4db182"
+    },
+    {
+      "path": "assets/game-profiles/game_menuotohaspring.png",
+      "bytes": 509874,
+      "sha256": "62a1d3f32a53cb9f1c314336fc05e4ac32f2b3bf9e45c7173d9a72e21433eef7"
+    },
+    {
+      "path": "assets/game-profiles/game_menuotohawinter.png",
+      "bytes": 619668,
+      "sha256": "ab92cab61b082ec9b5531adce3e573dea773941a435dca919368142ff1153af9"
+    },
+    {
+      "path": "assets/game-profiles/game_menurika.png",
+      "bytes": 596192,
+      "sha256": "4d2ed2a288ab13c68aaa8bd1ef4c86102fc1558e4d184f4dc151f4ecbefb0195"
+    },
+    {
+      "path": "assets/game-profiles/game_menurikafanfest26.png",
+      "bytes": 595067,
+      "sha256": "4b2344a67740d770e0f6870c2fc2985ae46be3463018782a53606ace9d5aa02f"
+    },
+    {
+      "path": "assets/game-profiles/game_menurikateacher.png",
+      "bytes": 485710,
+      "sha256": "93636a3a1e5fe4dc16c2c97581401b0d61c45a6a0bbfeec6e1d869f5aff5d445"
+    },
+    {
+      "path": "assets/game-profiles/game_menurin.png",
+      "bytes": 548042,
+      "sha256": "0e979bffac46ef1781cf897116bc0528ec5ce82fde1b005675a6d0476fb165b4"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinfanfest26.png",
+      "bytes": 675317,
+      "sha256": "2fc6d3344fe6986b093aa70417c694f0f01de02de7ba540e45af60c319f89b3f"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinjuly2023.png",
+      "bytes": 342311,
+      "sha256": "6a2bb6a246371d547027c408de9cd8bb4741b1ca8c03a0e804f14d1aaf396501"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinspring.png",
+      "bytes": 590718,
+      "sha256": "5f7b5f8c16d720ce35ac3980c2a2112bca14bfba8b7a9aaa406ec3b48e12356b"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinsummer.png",
+      "bytes": 529371,
+      "sha256": "93d870f2d724ebf3a57a8d43b96cfae8b20e488e500dcf288a0457e3351e24f0"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinwinter.png",
+      "bytes": 737910,
+      "sha256": "946aecfd36087433871fb3d6bb2ded4ab00bdb4ff5647c452390664ac5ba0589"
+    },
+    {
+      "path": "assets/game-profiles/game_menurinxmas.png",
+      "bytes": 556223,
+      "sha256": "35cc47b7f268c4fa89c8237ea2691a7aa8a0cb4c0c4fa743bd69c900fe99a8aa"
+    },
+    {
+      "path": "assets/game-profiles/game_menusana.png",
+      "bytes": 435048,
+      "sha256": "40d6a0b0731553caff93cadbdd33c24553b0b4ae700385e876dc9dfaef61badf"
+    },
+    {
+      "path": "assets/game-profiles/game_menusanadec2022.png",
+      "bytes": 418436,
+      "sha256": "ad5343a1c7b92497f1d7e0db7c3fce732d22061414c118ea5e1099cb22525d23"
+    },
+    {
+      "path": "assets/game-profiles/game_menusanafanfest26.png",
+      "bytes": 607216,
+      "sha256": "6c737e378baa8e5e71374b259025721bd5efce894ad6b1678801c71dba4c0997"
+    },
+    {
+      "path": "assets/game-profiles/game_menusanapajama.png",
+      "bytes": 454818,
+      "sha256": "d2edd260b64fae6139a7ce2b1f7658cb5c19013b901f51a8e042485ad6daa27d"
+    },
+    {
+      "path": "assets/game-profiles/game_menusanaturtleneck.png",
+      "bytes": 511754,
+      "sha256": "cfb18f2339cf47d28c2c29fb1be2ac5e823e8c7495fdd31bf697193338634054"
+    },
+    {
+      "path": "assets/game-profiles/game_menusanawinter.png",
+      "bytes": 577164,
+      "sha256": "626cddad94ceed213ff1ae232f9b91f6a99228aa98c7cd3c41178f50a63302f5"
+    },
+    {
+      "path": "assets/game-profiles/game_menusara.png",
+      "bytes": 541844,
+      "sha256": "b57d9a9b96a1021628e4cba84c968839b319a1b06c79a5d23a35b69f88dbf6ec"
+    },
+    {
+      "path": "assets/game-profiles/game_menusarafanfest25.png",
+      "bytes": 589944,
+      "sha256": "8ccca5b112cbfe499f6262566b04aebaf59cb66297b71fd9311db4addda2d181"
+    },
+    {
+      "path": "assets/game-profiles/game_menusarafanfest26.png",
+      "bytes": 588858,
+      "sha256": "6a23be1893aebc501d73689339bb0de31a30e472845d29e683f08fe4535c70e7"
+    },
+    {
+      "path": "assets/game-profiles/game_menusarapajama.png",
+      "bytes": 529105,
+      "sha256": "75d6ef58d7257523cfe09e7c606555bf37e02a8be77cd4badb87e38e98bfe451"
+    },
+    {
+      "path": "assets/game-profiles/game_menusarasummer.png",
+      "bytes": 619950,
+      "sha256": "047f81e54a9a1b6473968221fb059adc407f49d74c0116b8e22606ba1436bb5a"
+    },
+    {
+      "path": "assets/game-profiles/game_menusarawinter.png",
+      "bytes": 589705,
+      "sha256": "47f51e7f49d37cb7ba3acad08c2787a23918579d43e759c2451782a94cd6f5e0"
+    },
+    {
+      "path": "assets/game-profiles/game_menutouka.png",
+      "bytes": 618465,
+      "sha256": "d00e89eb6e73664239cb0ce68a3a853083f9145ac87768a7ccb6e40bd0514133"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukaapril2023.png",
+      "bytes": 477108,
+      "sha256": "3b497c8f28520b5959410c439d18f3d9bd7e85603e29799ddd35fc6f539cd2eb"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukafanfest25.png",
+      "bytes": 586787,
+      "sha256": "86bea579f286da1ae8ca3f8d34cddf488797893ff8ef5a622457261454f0fa7b"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukafanfest26.png",
+      "bytes": 616332,
+      "sha256": "e63230480278bbc135eed3cf05089feb0cc16f602275a7b2ba39ed2a42b6bed0"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukagreen.png",
+      "bytes": 654264,
+      "sha256": "23c862d48d6e03a489016f3aa5b693ab201055190271b3232121897290c516c3"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukasummer.png",
+      "bytes": 504543,
+      "sha256": "19a89c7ca9488f5b573b87b8e30cb00e0eca2a33fd43170015a025bc706196eb"
+    },
+    {
+      "path": "assets/game-profiles/game_menutoukawinter.png",
+      "bytes": 516435,
+      "sha256": "8ea46543c2616a19c71db103b54491004d00da583525937a268ead14675005af"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsubasa.png",
+      "bytes": 741791,
+      "sha256": "94e94bc6929f13eed5d99fe3f71bdadd4770efc2e2098f949e71acdc891b2759"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsubasafanfest26.png",
+      "bytes": 626216,
+      "sha256": "bfd26d0c469f2e5588f4cb7894c503e5268aa1b7228c8650f3fbde05d3cd6f34"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsubasasummer.png",
+      "bytes": 523312,
+      "sha256": "d04760d47bbcad06d06fcc8c243f2dce4f783205341ada1d8bf820c990310e11"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsubasawinter.png",
+      "bytes": 706672,
+      "sha256": "4ca7d9e7a19eab90f8134d3846c62ed5f56f79374844405dd106a3960505351c"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsukasa.png",
+      "bytes": 559730,
+      "sha256": "28cfab3766537dcdbb03e2455732182608773e3371916d7baa88e73ed19912c0"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsukasafanfest26.png",
+      "bytes": 401431,
+      "sha256": "0b8795fb1fd73207fd8cf5dc86a1c341e447d9f66348df5ae9da74cdd98f415b"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsukasapoor.png",
+      "bytes": 461929,
+      "sha256": "7684f1096f08112af47f1a0702592a09e230a7bc142dd07cc25ba26294863184"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsuneyo.png",
+      "bytes": 564992,
+      "sha256": "53585dddcad7be0085d16ff5addf0052cde641b5ea5ada1d03e5c52aa551759d"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsuneyofanfest26.png",
+      "bytes": 561197,
+      "sha256": "88c91bf4265839b726943878218cff3cbf8523e91c74e3196c7234f786ec9bcc"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsuneyonoodles.png",
+      "bytes": 173366,
+      "sha256": "eb32e653099962765d0e6667addaaca016022e7202b67719b342de4ea6f33c5f"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsuneyosummer.png",
+      "bytes": 495584,
+      "sha256": "cb463e47a090128b19c3ca1dc1ee6d5d7d358f74e872a83c2174c8620e044f06"
+    },
+    {
+      "path": "assets/game-profiles/game_menutsuneyowinter.png",
+      "bytes": 572239,
+      "sha256": "26c04f936a4fe5f68d8d21586e36c463bc2f2cf75f9dd65c61dce0b4af5a6e76"
+    },
+    {
+      "path": "assets/game-profiles/game_menuuta.png",
+      "bytes": 537272,
+      "sha256": "e37ace4addebb9f0d97973709d9701171352bf8cca7bdddd4d2050fe6283312e"
+    },
+    {
+      "path": "assets/game-profiles/game_menuutafanfest25.png",
+      "bytes": 653345,
+      "sha256": "31e9d8b9a04a4a137a8d66356b8a55d760f7f2faa7d20b6626ccf43838fda40b"
+    },
+    {
+      "path": "assets/game-profiles/game_menuutafanfest26.png",
+      "bytes": 585992,
+      "sha256": "8f92d8c679bb6479cdc261de9021af5f6e38568e2e9632a43ac5db01cb115640"
+    },
+    {
+      "path": "assets/game-profiles/game_menuutaspring.png",
+      "bytes": 540282,
+      "sha256": "fb20a2e6d7dcd748d84366db902f6269dbee6fbaa8df871690cbc3ac4f3299d9"
+    },
+    {
+      "path": "assets/game-profiles/game_menuutawinter.png",
+      "bytes": 574798,
+      "sha256": "7cdc76e8fc5f7438a44c190281d459136acab338e8cfc2784ebe7f96d48524f1"
+    },
+    {
+      "path": "assets/game-profiles/game_menuwakanafanfest26.png",
+      "bytes": 848835,
+      "sha256": "11b2a325e36306cc5614c30260dcc935356a5d717b317607260df091de347221"
+    },
+    {
+      "path": "assets/game-profiles/game_menuwakanashirt.png",
+      "bytes": 497328,
+      "sha256": "2c09e28cedead4a0ced922537215d8f32ef9f20437bf21ed188146117a0f853d"
+    },
+    {
+      "path": "assets/game-profiles/game_menuwakanateacher.png",
+      "bytes": 494824,
+      "sha256": "7fc0cabb5d7fba46a08fedf63d719760e92fc1d942a0bf321c27bdbb88170c26"
+    },
+    {
+      "path": "assets/game-profiles/game_menuwakanawinter.png",
+      "bytes": 751436,
+      "sha256": "852ea9a662376377509635e66ce0ea3c58b3a8a93cf98936ea5dee225b174edc"
+    },
+    {
+      "path": "assets/game-profiles/game_menuwakanawinter2.png",
+      "bytes": 559056,
+      "sha256": "7a780860fcd592e803ccb52c1887d8f66102ef0e0998fd0cc485408a43328792"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasu.png",
+      "bytes": 568918,
+      "sha256": "a2ad502c3d8a98c3e23e9b926f9f404d8a74c28cd5945943952611ee6917355b"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasufanfest25.png",
+      "bytes": 537854,
+      "sha256": "38e636cf31779c5d43442f3685804a193e156610daa7be560a3684c52465ee52"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasufanfest26.png",
+      "bytes": 639827,
+      "sha256": "66a8da6269d97daf7460579caf9daa1c8a7177b06c190bdcc13bfac229c34c1f"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasuspring.png",
+      "bytes": 584210,
+      "sha256": "3c01e7069be0807a023ce8d19993fafc882a8f406c9d7afe048fffbbd85e86c6"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasusummer.png",
+      "bytes": 692187,
+      "sha256": "21ab7f392891066008b04f893403f462a4f198211f8612f1a5016dcda588ab4f"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyasuwinter.png",
+      "bytes": 622738,
+      "sha256": "5cc8562ee512440d6867e832d53f77d8417f230df12b71781c787b5d1e54920e"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyuki.png",
+      "bytes": 538521,
+      "sha256": "8246dab3077380b0f1ad3657ccfbd6d8b0b7f8280a63e671a1d1399b2f438175"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyukiblack.png",
+      "bytes": 491392,
+      "sha256": "ed42febf1346154693c8d19a0a95387a7e8f20151cd8154a8c9e73e6e3e7b2e2"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyukifanfest26.png",
+      "bytes": 571927,
+      "sha256": "cea3b0606c04de6cbeb3ec27e94c2728fde854fbf037677533c4a125f2d810fd"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyukigreen.png",
+      "bytes": 613087,
+      "sha256": "83735ce05b725a8042c073dc7244b339e91450a43be275641ebac56bc591eba2"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyukijuly2023.png",
+      "bytes": 389901,
+      "sha256": "5c1e7e3c0c29e09c6940259eb9d10fcec55eefa63c25db07b1a8c18c6745ee68"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyukiwinter.png",
+      "bytes": 536589,
+      "sha256": "ad44295317424c3195539e9aae9b841f7caf9f9bad904591d2b438e258e38952"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyumi.png",
+      "bytes": 448452,
+      "sha256": "27b41c4adc87f6e948b56fb298dda59cbcd9324b4a4a1a397271f3be8f28bc8e"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyumifanfest26.png",
+      "bytes": 838649,
+      "sha256": "11f364c8f32417dfab05f53cfd8cb15abf61ffd80e8bf776ca5a1b8dc3e20cbd"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyumitanktop.png",
+      "bytes": 587756,
+      "sha256": "d9163cd4ba1a02b139bea8f9389536ef498d4856af9638f0362f63ae5a4004ce"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyumiwinter.png",
+      "bytes": 521102,
+      "sha256": "47ad34bfe890593775f8a96fb3ca4f01145ab3afd170d07baa1092c00f5d83b0"
+    },
+    {
+      "path": "assets/game-profiles/game_menuyumixmas.png",
+      "bytes": 96808,
+      "sha256": "29da0d90ab9c6cd63ca5e98105a7f8b4c2a3e9333b222aa6b03990d5b91ddbfd"
+    },
+    {
+      "path": "assets/game-profiles/generic-ami-1.png",
+      "bytes": 24348,
+      "sha256": "b75ebf8bc7d8c61e9a059ec1a85850a9cfa2f3dabda56382086848488060c45f"
+    },
+    {
+      "path": "assets/game-profiles/generic-ami-2.png",
+      "bytes": 26480,
+      "sha256": "901eb12040195387302956e1a2166beb4c08f4cda05a0c92e5d7b3c737920a0d"
+    },
+    {
+      "path": "assets/game-profiles/generic-ayane-1.png",
+      "bytes": 15052,
+      "sha256": "76ece6c2fc2634460021bf24e66c6c6910a51c726c6becd8a0419863112afd32"
+    },
+    {
+      "path": "assets/game-profiles/generic-ayane-2.png",
+      "bytes": 14112,
+      "sha256": "fea6f20381a0113649503d48d4fcd67e7d9ff9678ade13c4fe5d3dea23b2a253"
+    },
+    {
+      "path": "assets/game-profiles/generic-chika-1.png",
+      "bytes": 21452,
+      "sha256": "ec8eb0214e9ae09cc1c5099131aeef441f653700dc8a0068520bcaf59639a8f7"
+    },
+    {
+      "path": "assets/game-profiles/generic-chika-2.png",
+      "bytes": 22564,
+      "sha256": "4adfea9081e6411449afe02b4b2a358f33342c477ed2e3cccea9d8299a3bdd6a"
+    },
+    {
+      "path": "assets/game-profiles/generic-chinami-1.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-chinami-2.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-futaba-1.png",
+      "bytes": 22956,
+      "sha256": "6e1345ca66b67991ffd8b2a14504bccdfacdacf92579e16417e731ce4d0ee8b9"
+    },
+    {
+      "path": "assets/game-profiles/generic-futaba-2.png",
+      "bytes": 24756,
+      "sha256": "20a6d439d3a14beea05d7d6ddbd871303eca209eede568c767187a3d2d181ab5"
+    },
+    {
+      "path": "assets/game-profiles/generic-haruka-1.png",
+      "bytes": 21502,
+      "sha256": "30ef663d639799ba73d2d58d567aa2a82871f869fbf920e9e913b77c82affbfc"
+    },
+    {
+      "path": "assets/game-profiles/generic-haruka-2.png",
+      "bytes": 23356,
+      "sha256": "614eb2b1e920eac625318200c507522f4bf2d45edcee589e457e9cb556dadcb1"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-ami.png",
+      "bytes": 14618,
+      "sha256": "6adfb3f1cddfcab86d3c09ec0a85f2f129d7668026c8ccbcb3717636502c7e13"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-ayane.png",
+      "bytes": 12286,
+      "sha256": "8cc927dbe040a7a77defe216a86c782c39e3da4767c6ec36ed4cefb0484b5130"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-chika.png",
+      "bytes": 12166,
+      "sha256": "49c39db338d736a393c744c341bd0324f42a9de192f64d8d56faca0bca9d4198"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-chinami.png",
+      "bytes": 14575,
+      "sha256": "e16c902491ba124ebdaafb921430d7bb1dae41d79f221077f6d7877d6cfe76db"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-futaba.png",
+      "bytes": 14347,
+      "sha256": "b9a1070f40d9770fff4f90723276755ba56e523509a251ce0b17745e0ebbbd28"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-haruka.png",
+      "bytes": 14246,
+      "sha256": "7d0d8e56deeb0355e9ee94c426891e52fd19b18d5aa36b954a5e8b6381c387e7"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-imani.png",
+      "bytes": 14740,
+      "sha256": "a1a233dad68d2cd938eaa85a2f76d29feef2e7ea763003a08bf4b341ce96e468"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-io.png",
+      "bytes": 14879,
+      "sha256": "9508012ec931cf9f604f4d883395e2042f0774ba2b889f2ac1d87b558c3913a0"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-kaori.png",
+      "bytes": 12594,
+      "sha256": "c79be58758f67ff4b0b6862505e7a8b90213890ce19022872bef5ee41a88e541"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-karin.png",
+      "bytes": 14639,
+      "sha256": "d4fb1462596b583f897ff649420abd327afa08030a5168bd7bf91ceefffc6881"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-kirin.png",
+      "bytes": 14295,
+      "sha256": "4d0932eaeee813fe8779a73e4db969348bc3f046a9e7befad54e7695dabd8d97"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-maki.png",
+      "bytes": 14246,
+      "sha256": "d628ea69cd510d854b6bd3d8050ea04e84e7f234c10d0398d8d0b44b3e45efa7"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-makoto.png",
+      "bytes": 14205,
+      "sha256": "650d4bca24298d1a931bed733635d2ae0267fbb990e9397b8caf098cdead0f80"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-maya.png",
+      "bytes": 11674,
+      "sha256": "de42a33640501fbb55c1171c45dabfb181e6ac332145606d656a85921a7464f5"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-miku.png",
+      "bytes": 13923,
+      "sha256": "18ad2f4c35861599a06165d3b3633723035701575df29e78fa32bc6d370bd441"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-molly.png",
+      "bytes": 14381,
+      "sha256": "4d7832989ce8e9bca3b5bd0443e59c689a67f79a941c966ce3a087a67ab5bd44"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-nao.png",
+      "bytes": 13250,
+      "sha256": "cb244b3432a041ac8a3f572b242c705d8a2e2fab3e27eea0b0a70e1afd7e657f"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-niki.png",
+      "bytes": 12762,
+      "sha256": "16b52bcbb14500f550856668ed57f8d3afa6d6e5041c3b2a5e9247fbde8bd1bc"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-nodoka.png",
+      "bytes": 14788,
+      "sha256": "211f30695fe77f9b6993e77d8ad6b8950d2a71234d0f8ff97413513b427eacb2"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-noriko.png",
+      "bytes": 14604,
+      "sha256": "0eac98bdd88c58cc53e976e4151ce8d7609d707d881589ea1efc60d177a52eeb"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-osako.png",
+      "bytes": 14604,
+      "sha256": "33b5274aa4eff7bb05b22d51d7a144770f3616eadd51734ccbc54bd1c3a1d447"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-otoha.png",
+      "bytes": 14232,
+      "sha256": "220f895d7b3f4fcb91415230ebcce4142b7738f2d7d9d54a86183b562cda966b"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-rika.png",
+      "bytes": 14628,
+      "sha256": "0d4a6776d588b40ae8af5eee1fca153bc95b2aa079b1576fbd6e42e6d6c1690b"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-rin.png",
+      "bytes": 12397,
+      "sha256": "ec0b383a5efa2ec252ffbb8ff51fb7a37e8cbf556b2340be2d45f7ab64e21c0d"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-sana.png",
+      "bytes": 11336,
+      "sha256": "bd0af719c7fd19d4a97ead1d494c03759adca26b96d43660a0dc5ac8df294e93"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-sara.png",
+      "bytes": 13549,
+      "sha256": "b1496194e7493f980c01527bf3e84783ea3cd6fc116d6fa77dfba2fb3dbc7a46"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-touka.png",
+      "bytes": 14829,
+      "sha256": "8e5007f647a2121bcc15ba40ac6d53c1bf544b17993cadcdb9395f03449d88c0"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-tsubasa.png",
+      "bytes": 14922,
+      "sha256": "a1e1b3e54f554674eda0815f424fc0f99f48c927607e3aba27c90359988dd579"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-tsukasa.png",
+      "bytes": 14840,
+      "sha256": "a6108517afc977fa9b8ac9f19069add6de38f30ce688ca344146e8cb7a2d8681"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-tsuneyo.png",
+      "bytes": 14438,
+      "sha256": "8561ddde13e13782c4d64e3c1d63860807d720f31f36ee1329d20cd589f09d1d"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-uta.png",
+      "bytes": 14396,
+      "sha256": "62d914c4f1507a2d9de6c2fc730c296b31960ad6fa28f3b0fa72f17ff196c079"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-wakana.png",
+      "bytes": 12381,
+      "sha256": "c35d6c5cc25dec9d7d0c063f3a27d330b70d59b47736d9f73a7d3c910e26d708"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-yasu.png",
+      "bytes": 14784,
+      "sha256": "5b5bc0540aadf882427a6e928f3e577a7c6a212a47d2b08bdea90cb21904dcd5"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-yuki.png",
+      "bytes": 14368,
+      "sha256": "7e68323f9f99f5ccf469561b50aa666532a92a96881244ec28cf0c21cd49639b"
+    },
+    {
+      "path": "assets/game-profiles/generic-heading-yumi.png",
+      "bytes": 13659,
+      "sha256": "0e452869c57b989fb91123d9d97ae6ba80e8715b698b58d4a45f72c760fd5763"
+    },
+    {
+      "path": "assets/game-profiles/generic-imani-1.png",
+      "bytes": 120116,
+      "sha256": "1a0017d323ab9b62a78729c2710ea0046ee1372f4e7e8d104d3dfebac10bab85"
+    },
+    {
+      "path": "assets/game-profiles/generic-imani-2.png",
+      "bytes": 121022,
+      "sha256": "1ad4e2d6ebcf947009dd961a50c7827a35f156804ebd25e0d13a993ed2fa20cc"
+    },
+    {
+      "path": "assets/game-profiles/generic-io-1.png",
+      "bytes": 104727,
+      "sha256": "0b33ea2b30c5e31e1fceff7a6c1330611e38b283ba363170d548fb1152c98d24"
+    },
+    {
+      "path": "assets/game-profiles/generic-io-2.png",
+      "bytes": 105759,
+      "sha256": "cfb321c2dd6715d1475c9d0dd0ec6da75b71d5be4162e5b4f312b7f63b984ec2"
+    },
+    {
+      "path": "assets/game-profiles/generic-kaori-1.png",
+      "bytes": 113594,
+      "sha256": "96ad26d0a898f9ccb98369fbbb0e17f844bc4223fe0a86984c73ac297e7a3a31"
+    },
+    {
+      "path": "assets/game-profiles/generic-kaori-2.png",
+      "bytes": 118134,
+      "sha256": "415f2c1a25611a276edecfd816f66414cd8334c987c681d76b6f2408786e1c90"
+    },
+    {
+      "path": "assets/game-profiles/generic-karin-1.png",
+      "bytes": 145715,
+      "sha256": "d400ff613a409600f70e8963c3b81264fc482f2982fa6d8e324e7e2d3b1dfc68"
+    },
+    {
+      "path": "assets/game-profiles/generic-karin-2.png",
+      "bytes": 146501,
+      "sha256": "c0655d0797af1dacf3dde0d9fd50f48a4832caf4051e81e17b1239799aa3c2ce"
+    },
+    {
+      "path": "assets/game-profiles/generic-kirin-1.png",
+      "bytes": 18276,
+      "sha256": "a081296e1c490a93e632b831cf6f7270839e8128ed475497241d1761a85064e5"
+    },
+    {
+      "path": "assets/game-profiles/generic-kirin-2.png",
+      "bytes": 17204,
+      "sha256": "2c21b3d89ec13c47b9ad50c2b118e32a6aa42b92b577ff1217d553caf9829919"
+    },
+    {
+      "path": "assets/game-profiles/generic-maki-1.png",
+      "bytes": 21230,
+      "sha256": "4f00e6ecb70261b35462c32eb7eb392273770bb6d1c24aa057a4d6ed22ea5518"
+    },
+    {
+      "path": "assets/game-profiles/generic-maki-2.png",
+      "bytes": 21466,
+      "sha256": "a9b404f2258fe4ac835b5c0d6ca386e4ab0656e597fadb4edca553900ac49eb3"
+    },
+    {
+      "path": "assets/game-profiles/generic-makoto-1.png",
+      "bytes": 18520,
+      "sha256": "7079840fb374507945880226b0930dac249a953e43846c4ed1f6c64d7deb668c"
+    },
+    {
+      "path": "assets/game-profiles/generic-makoto-2.png",
+      "bytes": 18864,
+      "sha256": "997db88a65a72d48147b0906a0a9e4481140bf1cb1b3954e0fb54902f9251ee6"
+    },
+    {
+      "path": "assets/game-profiles/generic-maya-1.png",
+      "bytes": 20930,
+      "sha256": "65664a415136b0c2b092b4d9c32738195315beab12f072a4e6894ade66e7ba47"
+    },
+    {
+      "path": "assets/game-profiles/generic-maya-2.png",
+      "bytes": 22436,
+      "sha256": "8332f3cadbb1b58463ccffc4e7853684b526832b870ecc436dd9a7087efc6d83"
+    },
+    {
+      "path": "assets/game-profiles/generic-miku-1.png",
+      "bytes": 23686,
+      "sha256": "f1db749dd02273225ee69f2439a4449c3f1fd74a67d5daf6ea78310c55b0ced0"
+    },
+    {
+      "path": "assets/game-profiles/generic-miku-2.png",
+      "bytes": 24412,
+      "sha256": "c85c179acfd535feb3ff67bd9681e08fbb5a6778b0f52302b67f7965707f3e8b"
+    },
+    {
+      "path": "assets/game-profiles/generic-molly-1.png",
+      "bytes": 22088,
+      "sha256": "e0613f51fce608558e031a0a0f80eff47f0c2ad986911c2397992c070c349bba"
+    },
+    {
+      "path": "assets/game-profiles/generic-molly-2.png",
+      "bytes": 22792,
+      "sha256": "ddbf61df5aae50e17938a4fb9246d74e065b8b3abcfbf9f5b64ebd3fba0ead69"
+    },
+    {
+      "path": "assets/game-profiles/generic-nao-1.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-nao-2.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-niki-1.png",
+      "bytes": 19538,
+      "sha256": "b5bfe43a757fde91d1dad4e33fe67fb4fd1a099d90f090c7024ea0997e0f6f03"
+    },
+    {
+      "path": "assets/game-profiles/generic-niki-2.png",
+      "bytes": 20326,
+      "sha256": "0bdea58faf13171dbaab7bff17525df0d7010d23f34d6a4d33351f5d20c2581f"
+    },
+    {
+      "path": "assets/game-profiles/generic-nodoka-1.png",
+      "bytes": 21854,
+      "sha256": "9829d890dfa2d634a375e3463b865fd0b0ab184a602efca57e23449c9883a79f"
+    },
+    {
+      "path": "assets/game-profiles/generic-nodoka-2.png",
+      "bytes": 22836,
+      "sha256": "25d27848f8219e5088a214f8796a7a1e90af9fe0a75ab91a5895eadba7d35a88"
+    },
+    {
+      "path": "assets/game-profiles/generic-noriko-1.png",
+      "bytes": 11376,
+      "sha256": "4af3beec9730c46ab2d1e4e2e5936a45284cf5cdedc3b2911941deaf436dc6f9"
+    },
+    {
+      "path": "assets/game-profiles/generic-noriko-2.png",
+      "bytes": 8124,
+      "sha256": "0f052d50778bbf1fec1d0147a0017173aee59f8030ecaf3e375d151ff3e20db5"
+    },
+    {
+      "path": "assets/game-profiles/generic-osako-1.png",
+      "bytes": 16558,
+      "sha256": "348cc4389a981d1ad6941346f9c011e15448bcdec138f48a807261ff87b8be57"
+    },
+    {
+      "path": "assets/game-profiles/generic-osako-2.png",
+      "bytes": 16626,
+      "sha256": "6632768f5ac43ebd8191bae30286a10bfcfb4910b607fb4eed26954b5ac47894"
+    },
+    {
+      "path": "assets/game-profiles/generic-otoha-1.png",
+      "bytes": 119355,
+      "sha256": "c3e3537d7f9715b3bd509acdc224db388794acd5b1226b8ae7b9e466402c1dfb"
+    },
+    {
+      "path": "assets/game-profiles/generic-otoha-2.png",
+      "bytes": 122340,
+      "sha256": "c7449535654ad2399c41607e61aa7775527ebb212e462ad636838b151353504b"
+    },
+    {
+      "path": "assets/game-profiles/generic-rika-1.png",
+      "bytes": 148296,
+      "sha256": "1ac222b9322bc6042204dbfe9974a1b6b0a935969327c551a922be2085f35e79"
+    },
+    {
+      "path": "assets/game-profiles/generic-rika-2.png",
+      "bytes": 147834,
+      "sha256": "45b633c0623d2d59f8d10936ad288e39d68b85823a572b18d082ddd2fd641189"
+    },
+    {
+      "path": "assets/game-profiles/generic-rin-1.png",
+      "bytes": 119355,
+      "sha256": "c3e3537d7f9715b3bd509acdc224db388794acd5b1226b8ae7b9e466402c1dfb"
+    },
+    {
+      "path": "assets/game-profiles/generic-rin-2.png",
+      "bytes": 122340,
+      "sha256": "c7449535654ad2399c41607e61aa7775527ebb212e462ad636838b151353504b"
+    },
+    {
+      "path": "assets/game-profiles/generic-sana-1.png",
+      "bytes": 98143,
+      "sha256": "bc6e61f2c19c498d0416d82cd36b7fa0c41c781b4fcd75c68dfbceee487c409f"
+    },
+    {
+      "path": "assets/game-profiles/generic-sana-2.png",
+      "bytes": 94632,
+      "sha256": "39d374f69d5da845ed3e655eb19c4d0c84e96094b940d9f3231ce6039e98c5da"
+    },
+    {
+      "path": "assets/game-profiles/generic-sara-1.png",
+      "bytes": 18998,
+      "sha256": "12ed68ff1517548fd1b67ef2a6c942b01be5fcd3ec972d43c509b53283554f5a"
+    },
+    {
+      "path": "assets/game-profiles/generic-sara-2.png",
+      "bytes": 19260,
+      "sha256": "a960cd3ed25a0014c6b235053f018b14332e03f05582ff01f31f3575c5be8e13"
+    },
+    {
+      "path": "assets/game-profiles/generic-touka-1.png",
+      "bytes": 127181,
+      "sha256": "9e93e3895d1c2ff790ec4abbaf4971a4d2c201656ee42522138a5e841f572f6b"
+    },
+    {
+      "path": "assets/game-profiles/generic-touka-2.png",
+      "bytes": 125094,
+      "sha256": "22c6e0d50953658e600c25e85bfdb0e30d7d3aa6448d00c44cf8adcc96bccb1d"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsubasa-1.png",
+      "bytes": 126523,
+      "sha256": "e273ea48ee39233609fc3f6abf94e7cd4f5fab3273ad07850dba6796e3d06811"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsubasa-2.png",
+      "bytes": 127482,
+      "sha256": "50050e26c409a36dd8352f32f42a5b2686120eb925578fe9a72ad7a41f13728e"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsukasa-1.png",
+      "bytes": 145681,
+      "sha256": "098db9d095ec2c8e6ef700cf8fedf28a83fa38178c52f45bda23992a1ca2ca32"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsukasa-2.png",
+      "bytes": 147345,
+      "sha256": "b5345af8a42017ba5b5d295cb38be521f0a4f75362e4d50283fe586247c89dba"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsuneyo-1.png",
+      "bytes": 133444,
+      "sha256": "6780c7b710b3324fadb70c618f92981b2f1b2fc5d6d9b221502e06dae4a7c427"
+    },
+    {
+      "path": "assets/game-profiles/generic-tsuneyo-2.png",
+      "bytes": 137457,
+      "sha256": "83f0246f01bdd2623b33de18f7663e19cd61fdce62c63e659fbd1ddd1dd9c9c4"
+    },
+    {
+      "path": "assets/game-profiles/generic-uta-1.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-uta-2.png",
+      "bytes": 11906,
+      "sha256": "36d30aa5111b12fc0c21f05d8c9c0cb457ac8bf7ef292f3733a1b282462783be"
+    },
+    {
+      "path": "assets/game-profiles/generic-wakana-1.png",
+      "bytes": 16558,
+      "sha256": "348cc4389a981d1ad6941346f9c011e15448bcdec138f48a807261ff87b8be57"
+    },
+    {
+      "path": "assets/game-profiles/generic-wakana-2.png",
+      "bytes": 16626,
+      "sha256": "6632768f5ac43ebd8191bae30286a10bfcfb4910b607fb4eed26954b5ac47894"
+    },
+    {
+      "path": "assets/game-profiles/generic-yasu-1.png",
+      "bytes": 131768,
+      "sha256": "9301cbf983b2f0e0b6d9572d784a0dbd3ca17c759ba2afe44ed5c556f9e8cb38"
+    },
+    {
+      "path": "assets/game-profiles/generic-yasu-2.png",
+      "bytes": 127453,
+      "sha256": "6e6ab39d5ed5d1f366655ede1009bb21e91e1f1afd2fe3a30d5e21238bfcd07b"
+    },
+    {
+      "path": "assets/game-profiles/generic-yuki-1.png",
+      "bytes": 89918,
+      "sha256": "14244ad11cdcb8c4a078cb9d73774a1bf8c616816e15537b25d70991fc2bc512"
+    },
+    {
+      "path": "assets/game-profiles/generic-yuki-2.png",
+      "bytes": 76661,
+      "sha256": "8d8a1b677a60b91a05001036cc2ba52e979a1f14f77e4ded3cdc1e549867aae3"
+    },
+    {
+      "path": "assets/game-profiles/generic-yumi-1.png",
+      "bytes": 22096,
+      "sha256": "30227b3c1e9b495cfb3ff0fb58b085f24f9ab04df58fd92ae29d68bf50f4c2e4"
+    },
+    {
+      "path": "assets/game-profiles/generic-yumi-2.png",
+      "bytes": 23768,
+      "sha256": "aab9d11545904e7159a965411eaec2788e15530a63dca5fbfee4e5166585e5f7"
+    },
+    {
+      "path": "assets/game-profiles/harukaevrep1.png",
+      "bytes": 20862,
+      "sha256": "b559a1aa1765b18362eb424c69e7cafaef13c5901a93eb5331b1f50f3941f91e"
+    },
+    {
+      "path": "assets/game-profiles/harukaevrep2.png",
+      "bytes": 21250,
+      "sha256": "0c9be7c3c96857368537b8b1d4758d3312905558819a167303555b7edea51355"
+    },
+    {
+      "path": "assets/game-profiles/Hellowins.ttf",
+      "bytes": 77792,
+      "sha256": "1793ccc8b470bf30517560120b7759c1be3451422c73acbd488b1518d8a60d38"
+    },
+    {
+      "path": "assets/game-profiles/imanievrep1.png",
+      "bytes": 22124,
+      "sha256": "ac3351a1a119c71c2e0f9a3a14572df54b8f4f04defa5a8b46d3a8505459ff4c"
+    },
+    {
+      "path": "assets/game-profiles/imanievrep2.png",
+      "bytes": 21550,
+      "sha256": "dfac1874d31bd4397475475f25cd498e917b59eef84635b1f0f4f7d486ebf0cf"
+    },
+    {
+      "path": "assets/game-profiles/ioevrep1.png",
+      "bytes": 25534,
+      "sha256": "2b35debe095b56d88b066c7ce821e32aca98d57685ab0e6909533d8069f5991a"
+    },
+    {
+      "path": "assets/game-profiles/ioevrep2.png",
+      "bytes": 27708,
+      "sha256": "407e7115d06f33a7ae31adac5b31367dc632572af1edd850412162ea77c907e2"
+    },
+    {
+      "path": "assets/game-profiles/kaorievrep1.png",
+      "bytes": 26194,
+      "sha256": "b4ec9868550af8cc4a1f54e1e03bedfcacbf7f67236585a5c0fcffb20e896885"
+    },
+    {
+      "path": "assets/game-profiles/kaorievrep2.png",
+      "bytes": 29108,
+      "sha256": "09d7435bdc21089a207160b50f7de590d16cc9e86491f92e7fdf913363ab1357"
+    },
+    {
+      "path": "assets/game-profiles/karinevrep1.png",
+      "bytes": 150157,
+      "sha256": "c183cd723048fecc20623e6162b5782f9c568b9fcb70ef8c246ea37049ab645f"
+    },
+    {
+      "path": "assets/game-profiles/karinevrep2.png",
+      "bytes": 154999,
+      "sha256": "3485f7f690502c53c3b992c8d4539b3ba9f2dda7637ecb141ef1ead83fdbaa49"
+    },
+    {
+      "path": "assets/game-profiles/kirinevrep1.png",
+      "bytes": 19394,
+      "sha256": "bb5186e01d8e663b634fd0b472e18001981f173a0c9e9b599f9b19a8613c18f4"
+    },
+    {
+      "path": "assets/game-profiles/kirinevrep2.png",
+      "bytes": 20444,
+      "sha256": "761e341e110c5395c5e30ad7e9b45a916c653d717af4cade87cd8080f9b2e4c4"
+    },
+    {
+      "path": "assets/game-profiles/makievrep1.png",
+      "bytes": 18440,
+      "sha256": "2d72cc20233dc55a574b5859275fdeeee907b4d1430b348c16a4d5c99e9ac130"
+    },
+    {
+      "path": "assets/game-profiles/makievrep2.png",
+      "bytes": 20176,
+      "sha256": "2f1c3326360ee513320f3b1fe6c8e52a43ca09e8ad462ba44da4c4143cc17835"
+    },
+    {
+      "path": "assets/game-profiles/makotoevrep1.png",
+      "bytes": 17566,
+      "sha256": "d8678798ddeecccdc60b1e40106a5673c21cd1c65a3f989e925f13b4941565c3"
+    },
+    {
+      "path": "assets/game-profiles/makotoevrep2.png",
+      "bytes": 16132,
+      "sha256": "1feb122acaa4bda8736ccc14e79218c40e36b5981ed41de7dd86d865025acf1f"
+    },
+    {
+      "path": "assets/game-profiles/mayashrinerep1.png",
+      "bytes": 18498,
+      "sha256": "78d8a358ee9c6876faa5837da2d781fd9bb7a869ee0ab020c105052e7477d8d0"
+    },
+    {
+      "path": "assets/game-profiles/mayashrinerep2.png",
+      "bytes": 19754,
+      "sha256": "9b8a6e4232afea41f428102307ad9fef27f02c2352f215057bfceac54817f15a"
+    },
+    {
+      "path": "assets/game-profiles/mikuevrep1.png",
+      "bytes": 20432,
+      "sha256": "bdef3d16c09ec5d16bba7d7ac1ccde364e1a8be3b8d5a7ef7d38fd5cd5bde4df"
+    },
+    {
+      "path": "assets/game-profiles/mikuevrep2.png",
+      "bytes": 21850,
+      "sha256": "170863c1eaccf607ec4bba6743a2de1e8f0e669f06d8b7d535e0613b6c101ea4"
+    },
+    {
+      "path": "assets/game-profiles/mollyevrep1.png",
+      "bytes": 22290,
+      "sha256": "0343f5946791ff022647b1205bf0a53210d944b9fddcbc3535663271d0d4308f"
+    },
+    {
+      "path": "assets/game-profiles/mollyevrep2.png",
+      "bytes": 23648,
+      "sha256": "d60e26003c1609da670a9927cee3ca1cdaf0cc15b4bda7504ad4446473cc8250"
+    },
+    {
+      "path": "assets/game-profiles/naoevrep1.png",
+      "bytes": 21612,
+      "sha256": "aa32e624bf10ae1b2cca7543106a0de3e1995b97b92750db1906e6834f24269d"
+    },
+    {
+      "path": "assets/game-profiles/naoevrep2.png",
+      "bytes": 22864,
+      "sha256": "75f8266df3a39b6436730e7781ac7235c9d987fffa1ed0fc331be053aae33435"
+    },
+    {
+      "path": "assets/game-profiles/nikievrep1.png",
+      "bytes": 26968,
+      "sha256": "77d7a86a0ddd18d180e39b7bc834b64332385fa8b69b63bdfe4b4e3203eaed15"
+    },
+    {
+      "path": "assets/game-profiles/nikievrep2.png",
+      "bytes": 28734,
+      "sha256": "04b09c8d5af06a47a27383e5991e56d3b6c088527ec48c78ab9143436006f60d"
+    },
+    {
+      "path": "assets/game-profiles/nodokaevrep1.png",
+      "bytes": 18848,
+      "sha256": "9b1847cb101e5ab16ef45857863e699aaf8273d2561c3cb48fce84ce68166e3c"
+    },
+    {
+      "path": "assets/game-profiles/nodokaevrep2.png",
+      "bytes": 18908,
+      "sha256": "34cc6178ad807548873b542a39efc7d9f3d84212d5b9ed1be55534018a30f28a"
+    },
+    {
+      "path": "assets/game-profiles/norikoevrep1.png",
+      "bytes": 18910,
+      "sha256": "cb6ce9da90306a1a6a1f5efb70098442ae0098ef17e4ec532a1ab6c94144a06d"
+    },
+    {
+      "path": "assets/game-profiles/norikoevrep2.png",
+      "bytes": 19104,
+      "sha256": "462bea9aca803760fbd1dcbfbe61d672279d8767f898234daad1dbb5e442677a"
+    },
+    {
+      "path": "assets/game-profiles/osakoevrep1.png",
+      "bytes": 19632,
+      "sha256": "b18a1d4ee10cd52e91ab640319dc6b4480c7fe8b7b72b966532802d51b7d9390"
+    },
+    {
+      "path": "assets/game-profiles/osakoevrep2.png",
+      "bytes": 19462,
+      "sha256": "5d048196affad7699873eb3e1ee3300ecaef3c8e78e2d1d736a7a25e2155c7ff"
+    },
+    {
+      "path": "assets/game-profiles/otohaevrep1.png",
+      "bytes": 24334,
+      "sha256": "413a864e9135ba9a5e0f6c85b8df1eda784438398ff47446d38cffd1e5e6c943"
+    },
+    {
+      "path": "assets/game-profiles/otohaevrep2.png",
+      "bytes": 25992,
+      "sha256": "8739fe081ecdc1df68d47eb1339db79a65974844c41458c16f7be7a866b5d9c0"
+    },
+    {
+      "path": "assets/game-profiles/rikaevrep1.png",
+      "bytes": 18816,
+      "sha256": "88218e2c4f04e376404828d91016480ecacd8c6c2f667f5bce0e6fc4a65dd32f"
+    },
+    {
+      "path": "assets/game-profiles/rikaevrep2.png",
+      "bytes": 17814,
+      "sha256": "1ae931e685b3fcf1711d612dce08f0986e239ce952c40880536da01358f0ea5e"
+    },
+    {
+      "path": "assets/game-profiles/rinevrep1.png",
+      "bytes": 23936,
+      "sha256": "e4374ed1143d1a01e0872a29083a7723301c784953fc67fb6c1a1421ef06e549"
+    },
+    {
+      "path": "assets/game-profiles/rinevrep2.png",
+      "bytes": 25142,
+      "sha256": "f2fd8c1c5d9578372bfa937c70a17e2d57914196ba82c516682f9d50db14a735"
+    },
+    {
+      "path": "assets/game-profiles/sanaevrep1.png",
+      "bytes": 20976,
+      "sha256": "9503ebfdb8690741592816809583253c2715b9df46aed288e2bf851e1adfa851"
+    },
+    {
+      "path": "assets/game-profiles/sanaevrep2.png",
+      "bytes": 20920,
+      "sha256": "38e41d9ee2687f18b95f1d4cc65041ad32f246ea66c6641e953583b10de051c8"
+    },
+    {
+      "path": "assets/game-profiles/saraevrep1.png",
+      "bytes": 21066,
+      "sha256": "893ca37a4a5a632d5553bb3659c3ebfd226183414023ee33cb851a9060221178"
+    },
+    {
+      "path": "assets/game-profiles/saraevrep2.png",
+      "bytes": 21530,
+      "sha256": "d10b1169ba0ff548ce871c7b4e7ce9f74fa908dc2dfd9bdb62a4a1dd1ecc91bb"
+    },
+    {
+      "path": "assets/game-profiles/toukaevrep1.png",
+      "bytes": 19064,
+      "sha256": "ef75bc7a1cfd25bfec692c8132428b8e883d3d9c0725d8d43409badfe27ea047"
+    },
+    {
+      "path": "assets/game-profiles/toukaevrep2.png",
+      "bytes": 20426,
+      "sha256": "6a7ae578b1c2e8c1ac113c6da9e5bf6ac1e79478f651ce5d3fc01db5cd237243"
+    },
+    {
+      "path": "assets/game-profiles/tsubasaevrep1.png",
+      "bytes": 26972,
+      "sha256": "6894bfa67395f05b676a4fef5cbe2a9ebab1be5cd561a05c3038b29374cf0eda"
+    },
+    {
+      "path": "assets/game-profiles/tsubasaevrep2.png",
+      "bytes": 29922,
+      "sha256": "09762cc0767d33353691aea41e84f34e11ca187b53cecda925e5bb7bf41d2607"
+    },
+    {
+      "path": "assets/game-profiles/tsukasaevrep1.png",
+      "bytes": 21850,
+      "sha256": "b5376326791a7002133fe41705a44e58018785fa37795b6e6252ea89d618a8e7"
+    },
+    {
+      "path": "assets/game-profiles/tsukasaevrep2.png",
+      "bytes": 21430,
+      "sha256": "de86163fb4603faef825d3dacc489a39fe00fc516cbcdabf52fbec39b4adf3f0"
+    },
+    {
+      "path": "assets/game-profiles/tsuneyoevrep1.png",
+      "bytes": 23056,
+      "sha256": "aa6ae3aa13bcadb28a1725031465bee490a20843fdec13ffbaa714b475d03ace"
+    },
+    {
+      "path": "assets/game-profiles/tsuneyoevrep2.png",
+      "bytes": 23728,
+      "sha256": "3e8d11b8501f21c7c7704737722970540b2bd27700b882a7ae523bd1a8595d41"
+    },
+    {
+      "path": "assets/game-profiles/utaevrep1.png",
+      "bytes": 20260,
+      "sha256": "d046c7e38c296e7fefdb7d942f239b937c314d23bb57dff866e783b291c4d5fa"
+    },
+    {
+      "path": "assets/game-profiles/utaevrep2.png",
+      "bytes": 21840,
+      "sha256": "60b0e670b5ab91df74332ac7ec450fcfa3a3aa36a36ac62ec21bfd7cbf51939f"
+    },
+    {
+      "path": "assets/game-profiles/wakanaevrep1.png",
+      "bytes": 20274,
+      "sha256": "90fddd706e9382a881574ace80c03cafa0c9ec97b5d68c80b13afddd5e0ef2b5"
+    },
+    {
+      "path": "assets/game-profiles/wakanaevrep2.png",
+      "bytes": 19476,
+      "sha256": "f95a6f2c341908a7f124e6daf403fec1f16c5f88dd263ee509c26b4c43bd6ab1"
+    },
+    {
+      "path": "assets/game-profiles/yasuevrep1.png",
+      "bytes": 18386,
+      "sha256": "fcaafd2b80000c183c48097c364a4f348cc503c00bf47f31e8968bfc1167e634"
+    },
+    {
+      "path": "assets/game-profiles/yasuevrep2.png",
+      "bytes": 18912,
+      "sha256": "59368729d1be69dbfd396b7c6c94caa2e5065a1fe40a26bf25dde4ea703bbaf6"
+    },
+    {
+      "path": "assets/game-profiles/yukievrep1.png",
+      "bytes": 23932,
+      "sha256": "92776ae1dcd6873a098b4ddfb4b069088639f23dcd3fd65388282faeb850616e"
+    },
+    {
+      "path": "assets/game-profiles/yukievrep2.png",
+      "bytes": 25010,
+      "sha256": "3647d7cb93d9a7d8e589086acd6a7ee91634d75fead7f101ad06f0a506b7556f"
+    },
+    {
+      "path": "assets/game-profiles/yumievrep1.png",
+      "bytes": 17342,
+      "sha256": "b24ab40615b659d7a36a241d75156adb3f5ffa98dcc26b9e94eb7dbd31a9838c"
+    },
+    {
+      "path": "assets/game-profiles/yumievrep2.png",
+      "bytes": 17082,
+      "sha256": "f684c3798f0c7bae6d21716d10a1ab3befba0e194997dbfaf7f425ed680ea149"
+    },
+    {
+      "path": "assets/legacy/avatars/Ami.webp",
+      "bytes": 6790,
+      "sha256": "344cb5850503bea9bfaccde2be43da754b3f2d3a900639d9975c7603e9d74179"
+    },
+    {
+      "path": "assets/legacy/avatars/Ayane.webp",
+      "bytes": 5544,
+      "sha256": "01422e7d02ae41785ecd01b07dd7996ad61b7fab2d5187cb43750479ca98fa9e"
+    },
+    {
+      "path": "assets/legacy/avatars/Chika.webp",
+      "bytes": 5810,
+      "sha256": "e17d5c9f77c2100c80a8dd5bf4a58a0dded010b32cc8c58c7b27789480252694"
+    },
+    {
+      "path": "assets/legacy/avatars/Chinami.webp",
+      "bytes": 5982,
+      "sha256": "e14cccf0ad68a4d9c1353f7662c027fce1716e75834b43470924f852f47aeb5d"
+    },
+    {
+      "path": "assets/legacy/avatars/Futaba.webp",
+      "bytes": 6432,
+      "sha256": "8c0c94c55ff61b49ee944a0b8c2c73c55d7f403204f28a4f6417286a9bddeda0"
+    },
+    {
+      "path": "assets/legacy/avatars/Haruka.webp",
+      "bytes": 6246,
+      "sha256": "75140e8730f6b7c6c2304693b4a38dc6fa95ec64fa2d7989343c6107d65ffb8d"
+    },
+    {
+      "path": "assets/legacy/avatars/Imani.webp",
+      "bytes": 6478,
+      "sha256": "62bff4e8fc6c5356eafe98fdcafc9fd47b6bdf1120322182c6d4019eef92b113"
+    },
+    {
+      "path": "assets/legacy/avatars/Io.webp",
+      "bytes": 6174,
+      "sha256": "22060a0de00af4be8ee44f22220a634b3facd27bb5e005cce8dee3d9b202527f"
+    },
+    {
+      "path": "assets/legacy/avatars/Kaori.webp",
+      "bytes": 5218,
+      "sha256": "3d2ecc16f94990e6de91021d02c0e8f2df8a7a6c9c4780c2de9706473069d45d"
+    },
+    {
+      "path": "assets/legacy/avatars/Karin.webp",
+      "bytes": 6464,
+      "sha256": "9f3d94efc76ce6477e5a99d0e2019d7b641c64acac665ab4610b7f70b7feb368"
+    },
+    {
+      "path": "assets/legacy/avatars/Kirin.webp",
+      "bytes": 5810,
+      "sha256": "5aa3b0b154b925283280cee55f9b9e4908855ec09fec5a7ae17585c726116e70"
+    },
+    {
+      "path": "assets/legacy/avatars/Maki.webp",
+      "bytes": 5262,
+      "sha256": "1cc4a794bdd96f4443086cfdb2c1511de9c9020832ffbff90b9a06c237365780"
+    },
+    {
+      "path": "assets/legacy/avatars/Makoto.webp",
+      "bytes": 5022,
+      "sha256": "1a0161cbf120265ff108c782e83b2f458d1630124d18a30700c2a30cfadf579f"
+    },
+    {
+      "path": "assets/legacy/avatars/Maya.webp",
+      "bytes": 5736,
+      "sha256": "ea688e5c350ea10afba5a7180443814925b5e10c21be9483ac22e6039fd6cebc"
+    },
+    {
+      "path": "assets/legacy/avatars/Miku.webp",
+      "bytes": 7062,
+      "sha256": "c9878b14917a3a4102b85080363fd1be0620d04f72310124880a130798a7e444"
+    },
+    {
+      "path": "assets/legacy/avatars/Molly.webp",
+      "bytes": 7068,
+      "sha256": "91f4581b9e4d4080d5abfa5fc0584ffa79dbad6b18e23cb2397c474ffda0f1d0"
+    },
+    {
+      "path": "assets/legacy/avatars/Nao.webp",
+      "bytes": 11546,
+      "sha256": "3cc7155891e9cf3b1477712300e2fc43668f4156fdc555f8d73d42e78881661d"
+    },
+    {
+      "path": "assets/legacy/avatars/Niki.webp",
+      "bytes": 7104,
+      "sha256": "834615350538872649858847842b4341b416b5a3320b5d0f6577b6819b2a73eb"
+    },
+    {
+      "path": "assets/legacy/avatars/Nodoka.webp",
+      "bytes": 6062,
+      "sha256": "06ca835d7767a9f24616b833a7ac0ffdb92db49897b93d74b1b8278e19cb5903"
+    },
+    {
+      "path": "assets/legacy/avatars/Noriko.webp",
+      "bytes": 6562,
+      "sha256": "b3fc59ca784eb40782123b5b06c64517b124327fb0677b810372c90d065fb49b"
+    },
+    {
+      "path": "assets/legacy/avatars/Osako.webp",
+      "bytes": 5620,
+      "sha256": "e0fc320b44736bc4e70af7392ed00fa69ed71ce0cd1eb468ab1deeb773637b4c"
+    },
+    {
+      "path": "assets/legacy/avatars/Otoha.webp",
+      "bytes": 5858,
+      "sha256": "ad1a9a1c924c8c00c8f879fb5ce21c45ad154ca863bc925fbb6da2abbbf44e5b"
+    },
+    {
+      "path": "assets/legacy/avatars/Rika.webp",
+      "bytes": 5448,
+      "sha256": "1b327a1473313b2f765d29811144393f87b333540fd50ea7bcf799d0a73108d2"
+    },
+    {
+      "path": "assets/legacy/avatars/Rin.webp",
+      "bytes": 6446,
+      "sha256": "444e0cdbfef205366b314ab15e4c43ecac54b54bea446fef09c78ccf0cc087c5"
+    },
+    {
+      "path": "assets/legacy/avatars/Sana.webp",
+      "bytes": 5586,
+      "sha256": "0a9b4787fef94a9b98ebd7ac338ef0368687aa18e8f7b1f0e7a120cf8860b5a3"
+    },
+    {
+      "path": "assets/legacy/avatars/Sara.webp",
+      "bytes": 6202,
+      "sha256": "500442149c7b86e92803151fee91f8af5e49c61d30f86e186ece0ec2d0c34333"
+    },
+    {
+      "path": "assets/legacy/avatars/Touka.webp",
+      "bytes": 5536,
+      "sha256": "c115f271f954ee51234b14607ea06a243badc6bfdaf8ac61078e9cc46cf85d15"
+    },
+    {
+      "path": "assets/legacy/avatars/Tsubasa.webp",
+      "bytes": 6436,
+      "sha256": "e842585f004add76390c4edf80ac51d8ab925ec0f7489af75bb3abb5ff5c4156"
+    },
+    {
+      "path": "assets/legacy/avatars/Tsukasa.webp",
+      "bytes": 4738,
+      "sha256": "84b893d94dcab704ffe1b0981e74efafb3ad22e7bd4e516912ec312dddeb1ac3"
+    },
+    {
+      "path": "assets/legacy/avatars/Tsuneyo.webp",
+      "bytes": 5676,
+      "sha256": "96fd4a8b6f3f933b2e47a92e668499654ff44addb76f0c84973549447fee8dcb"
+    },
+    {
+      "path": "assets/legacy/avatars/Uta.webp",
+      "bytes": 6382,
+      "sha256": "60c5d3e1b60aa4824dbe9663e0fc32c1f1a3bf5ddff97ce5d4fe85f364f3fdb6"
+    },
+    {
+      "path": "assets/legacy/avatars/Wakana.webp",
+      "bytes": 5530,
+      "sha256": "ce09ba8aba76c43f25b4d6e1464d6ea3884b9dbc919952dfd3086edacc5b4e40"
+    },
+    {
+      "path": "assets/legacy/avatars/Yasu.webp",
+      "bytes": 6960,
+      "sha256": "558f7396ab109e48a8a5294b628d414a947692c8f62a74b4dbdf5562767d2ef8"
+    },
+    {
+      "path": "assets/legacy/avatars/Yuki.webp",
+      "bytes": 5542,
+      "sha256": "aafaa4e4627d65fcf7b9ef0d0bc79df2943bad3c2e34d2f928f6f6ceaa3bd841"
+    },
+    {
+      "path": "assets/legacy/avatars/Yumi.webp",
+      "bytes": 5868,
+      "sha256": "e89a201fe66ea8bd2c8ae0300f90b5a9c9811324bbe2a931476e164a75a5a2c5"
+    },
+    {
+      "path": "assets/legacy/misc/ch1_event.webp",
+      "bytes": 18678,
+      "sha256": "53f2a7f6d955f381f8785e459e5fd134dbc4913f4505822c6a36904e8fe6326c"
+    },
+    {
+      "path": "assets/legacy/misc/console1.webp",
+      "bytes": 37888,
+      "sha256": "fb37d767ed157da9e3f412d0f922bc9d3cfb94aaf960ddc5218d4e669b4916dd"
+    },
+    {
+      "path": "assets/legacy/misc/console2.webp",
+      "bytes": 31572,
+      "sha256": "11bf336153fa412aa7dcbbc7360ab7ff5ee5e0e64d8d187855e3b04124a10c32"
+    },
+    {
+      "path": "assets/legacy/misc/console3.webp",
+      "bytes": 33322,
+      "sha256": "12aa8cf1d91f14d27e2da5724af0b714e348494e4f4ea32c5c95d7592e20af16"
+    },
+    {
+      "path": "assets/legacy/misc/easter_banner.webp",
+      "bytes": 10098,
+      "sha256": "6f9381e508d33bc82f341c5beba5eb37c88da79ca440ee025bac916f5da5093b"
+    },
+    {
+      "path": "assets/legacy/misc/easter_dlc.webp",
+      "bytes": 84904,
+      "sha256": "68bc70c3047d1b84fea924536830f878615a44ce782362d106cb9972db7433ff"
+    },
+    {
+      "path": "assets/legacy/misc/easter_menu.webp",
+      "bytes": 39890,
+      "sha256": "89a1dbc045d7ee7870808413c68f0251a360a25e3e52f6917b63c608f53c96c6"
+    },
+    {
+      "path": "assets/legacy/misc/happy_event.webp",
+      "bytes": 22340,
+      "sha256": "6ba821c245fa7d8b52885cadb5de99f761a4d3f9a2858b61b61f0c94e7522ef1"
+    },
+    {
+      "path": "assets/legacy/misc/tracker1.webp",
+      "bytes": 101162,
+      "sha256": "abb4e6289079f08972b52dc06528b75ef9af3d549b641a2b80ddd8e158185b29"
+    },
+    {
+      "path": "assets/legacy/misc/tracker2.webp",
+      "bytes": 41532,
+      "sha256": "e3609d99b76d8cfa016fc36b58fd66d4c6b16dbffc4b0720f6de1813b4383604"
+    },
+    {
+      "path": "assets/legacy/portraits/Ami.webp",
+      "bytes": 26476,
+      "sha256": "243efc0eea5a64c3bbc6e1ca6bcaae7ddea3292a2c778827a5724392a5974302"
+    },
+    {
+      "path": "assets/legacy/portraits/Ayane.webp",
+      "bytes": 27480,
+      "sha256": "73205e35142b2ebcd313ee647269e730faed7816bb963392d0b2fb88e6a9b6e7"
+    },
+    {
+      "path": "assets/legacy/portraits/Chika.webp",
+      "bytes": 25338,
+      "sha256": "5cfb55479e29ee4580938fbe83416b0d5c714ad71711373573bab1615814d22e"
+    },
+    {
+      "path": "assets/legacy/portraits/Chinami.webp",
+      "bytes": 32404,
+      "sha256": "593a3471de3718b817c56406fb88991c0ec87364a69daa99fac12b49be98b792"
+    },
+    {
+      "path": "assets/legacy/portraits/Futaba.webp",
+      "bytes": 21200,
+      "sha256": "b4429f358b55065b59f69e663daebac371775a280953227005d4199a15c8a83e"
+    },
+    {
+      "path": "assets/legacy/portraits/Haruka.webp",
+      "bytes": 28016,
+      "sha256": "f3015d51b01d23a63e602ac95f82ca761acd3c358e88f69c3419397fad726e27"
+    },
+    {
+      "path": "assets/legacy/portraits/Imani.webp",
+      "bytes": 37744,
+      "sha256": "9aa82595c620c8dcca5d681d2a797b2bde56c85c76154c6fed7ad957fc9d401a"
+    },
+    {
+      "path": "assets/legacy/portraits/Io.webp",
+      "bytes": 17418,
+      "sha256": "6b98567a68e78af2296d703c60f25c401a3ad3cd8633f2ef9d0e703acf538d0b"
+    },
+    {
+      "path": "assets/legacy/portraits/Kaori.webp",
+      "bytes": 42792,
+      "sha256": "9d92b419163043acfc42b1fc38480dc06a031d7e26646a2ffd164bf5928baecd"
+    },
+    {
+      "path": "assets/legacy/portraits/Karin.webp",
+      "bytes": 22778,
+      "sha256": "3b54a666f4083b326f0dba74881f9dab4cfef46ba0091f0c1f22c137be0969ed"
+    },
+    {
+      "path": "assets/legacy/portraits/Kirin.webp",
+      "bytes": 32620,
+      "sha256": "1a37b90622789476cf0b6257a5b0ead54a8f28689bdfcd2907798eee39918985"
+    },
+    {
+      "path": "assets/legacy/portraits/Maki.webp",
+      "bytes": 21910,
+      "sha256": "83b4b8adb789cebba60edb6ff1517a051f52ef8790badd7359fbf5774f6673a8"
+    },
+    {
+      "path": "assets/legacy/portraits/Makoto.webp",
+      "bytes": 22290,
+      "sha256": "3bffe237f77e971cdcb7cb954a39f7370149e4b0040880140e7200e3597cb630"
+    },
+    {
+      "path": "assets/legacy/portraits/Maya.webp",
+      "bytes": 27280,
+      "sha256": "c7602d1470decb11a1e236897a5951cf3ac01f002e44a7c6c108068b2ed97a84"
+    },
+    {
+      "path": "assets/legacy/portraits/Miku.webp",
+      "bytes": 18478,
+      "sha256": "090f713ab608678019712b1af278e30e1c84cb78cd780376f08873a9b99494a8"
+    },
+    {
+      "path": "assets/legacy/portraits/Molly.webp",
+      "bytes": 30394,
+      "sha256": "abc5fecbe3014addd722594aefd33e33577cf5652c68aacee042925040246e28"
+    },
+    {
+      "path": "assets/legacy/portraits/Nao.webp",
+      "bytes": 28392,
+      "sha256": "829380f5f4463d46adf00b57ad6b544e230a02c5eb20e1f97a71efc05beee5ba"
+    },
+    {
+      "path": "assets/legacy/portraits/Niki.webp",
+      "bytes": 22178,
+      "sha256": "31b3a4c01b6bd7798357405216e29d27918a295cf0429b855892ba66cc423425"
+    },
+    {
+      "path": "assets/legacy/portraits/Nodoka.webp",
+      "bytes": 33208,
+      "sha256": "45b85c7e0482b4023100ad570f3fb18296789e640f2004a8059e437ca4188be9"
+    },
+    {
+      "path": "assets/legacy/portraits/Noriko.webp",
+      "bytes": 41740,
+      "sha256": "22e0342c67ccd3b329a5b5706cad76cb348d739bf062e3fda5b3b36150906072"
+    },
+    {
+      "path": "assets/legacy/portraits/Osako.webp",
+      "bytes": 25178,
+      "sha256": "fd57783d24095dc6cffe789f151bb3bc11e8f003c18cd95a147bd1958c0dc38f"
+    },
+    {
+      "path": "assets/legacy/portraits/Otoha.webp",
+      "bytes": 32160,
+      "sha256": "9b395ff9f1179959fc9111924a6255663de6b6597e668b98b34a9eab544d4f97"
+    },
+    {
+      "path": "assets/legacy/portraits/Rika.webp",
+      "bytes": 29254,
+      "sha256": "a9f273e4f89649dcd5524b05cd2909b6bd336fc5286c047927bdcd329461c9ec"
+    },
+    {
+      "path": "assets/legacy/portraits/Rin.webp",
+      "bytes": 32246,
+      "sha256": "800092d209b6249cf51f9b8a5aa8d14711b8e8384d95b4253ba717948677a835"
+    },
+    {
+      "path": "assets/legacy/portraits/Sana.webp",
+      "bytes": 22686,
+      "sha256": "5fa9be629292a608aa1ea64bcef721272ab607894a1989b13228249d7f69d788"
+    },
+    {
+      "path": "assets/legacy/portraits/Sara.webp",
+      "bytes": 42346,
+      "sha256": "df0c0ffc562da30055b95b5d4a724172ae9e7ae9606bcc6dd1d9b53457932415"
+    },
+    {
+      "path": "assets/legacy/portraits/Touka.webp",
+      "bytes": 31486,
+      "sha256": "308b574464758fbfa7492840c3a640f7d8a4eea6794bb09b6121f137a4aeab54"
+    },
+    {
+      "path": "assets/legacy/portraits/Tsubasa.webp",
+      "bytes": 31396,
+      "sha256": "e6932307b444e96aabc76a2341c8677945e3a648c3859a970c7aabb4d799a562"
+    },
+    {
+      "path": "assets/legacy/portraits/Tsukasa.webp",
+      "bytes": 28832,
+      "sha256": "ec4674e76c4332f1504af27e1cf4d64124f024638bfc6f9577eac244c4196212"
+    },
+    {
+      "path": "assets/legacy/portraits/Tsuneyo.webp",
+      "bytes": 19284,
+      "sha256": "20270f79571214bc397e25087fe5ce7ba8849c07ccd9fc8e3f5055bc75e9a1fb"
+    },
+    {
+      "path": "assets/legacy/portraits/Uta.webp",
+      "bytes": 29464,
+      "sha256": "c1926461b9e007581aec1e40844bb26e1bbf5934c38e9149571e0d939aacdf1a"
+    },
+    {
+      "path": "assets/legacy/portraits/Wakana.webp",
+      "bytes": 41314,
+      "sha256": "4879c9e9c1af1498b07a8ca59ae342d58f58a4443ca1a9c37f3cde649b6b35af"
+    },
+    {
+      "path": "assets/legacy/portraits/Yasu.webp",
+      "bytes": 34110,
+      "sha256": "7b0f2dc93c0b4bac122d67eb627b14653a26fbd7ec3f8d8b8be8c441c34df9af"
+    },
+    {
+      "path": "assets/legacy/portraits/Yuki.webp",
+      "bytes": 30912,
+      "sha256": "df31fd5cda5d4a9516fc853330b9948bd198b7c8eb6897e361d7ae25f856aa3d"
+    },
+    {
+      "path": "assets/legacy/portraits/Yumi.webp",
+      "bytes": 23690,
+      "sha256": "a07ab02dc23080ccb3973516464de713fb13e38e766f375af2af4da7f782aab5"
+    },
+    {
+      "path": "assets/legacy/single/group.webp",
+      "bytes": 188028,
+      "sha256": "d5582127c94eac065e6fd8e596eab3c87a7bbfa1e0151cb43c81d5f0ec957fa5"
+    }
+  ]
+}
